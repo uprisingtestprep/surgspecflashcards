@@ -1,0 +1,3002 @@
+[
+  {
+    "chapter": 1,
+    "front": "Along what axes are surgical specialties organized?",
+    "back": "By anatomic region, by an organ system that crosses regions, by a class of disease, and by a patient population. These differing axes are why specialty scopes overlap.",
+    "id": 1
+  },
+  {
+    "chapter": 1,
+    "front": "What are the two great parent disciplines of surgery?",
+    "back": "General surgery, the trunk that produced surgeons of the abdomen, and orthopedic surgery, the discipline of the musculoskeletal system.",
+    "id": 2
+  },
+  {
+    "chapter": 1,
+    "front": "Why did cardiac, vascular, and transplant surgery separate relatively late?",
+    "back": "They were driven by technologies such as cardiopulmonary bypass and immunosuppression that were too complex to be practiced part-time.",
+    "id": 3
+  },
+  {
+    "chapter": 1,
+    "front": "How long is a surgical residency, and how does the trainee progress?",
+    "back": "Typically five to seven years of supervised graduated responsibility, moving from holding retractors to operating independently, measured in documented case numbers.",
+    "id": 4
+  },
+  {
+    "chapter": 1,
+    "front": "What does board certification define?",
+    "back": "The scope of a specialty, the diseases and operations its members are trained to manage, which is the boundary of demonstrated competence.",
+    "id": 5
+  },
+  {
+    "chapter": 1,
+    "front": "Give an example of one operation shared by two specialties because of overlapping scope.",
+    "back": "Carpal tunnel release is performed by hand surgeons who trained through either orthopedic surgery or plastic surgery.",
+    "id": 6
+  },
+  {
+    "chapter": 1,
+    "front": "Who makes up the core operating room team?",
+    "back": "The surgeon, one or more assistants, a scrub nurse or technologist, a circulating nurse, and an anesthesiologist or nurse anesthetist.",
+    "id": 7
+  },
+  {
+    "chapter": 1,
+    "front": "What are the three phases of the perioperative continuum?",
+    "back": "The preoperative phase of diagnosis and optimization, the intraoperative operation and anesthesia, and the postoperative phase of recovery and complication management.",
+    "id": 8
+  },
+  {
+    "chapter": 1,
+    "front": "In which specialty were enhanced recovery pathways first developed?",
+    "back": "Colorectal surgery, from which they spread across the other specialties, measurably shortening recovery and reducing complications.",
+    "id": 9
+  },
+  {
+    "chapter": 1,
+    "front": "What old practices did enhanced recovery pathways replace?",
+    "back": "Prolonged fasting, bed rest, and heavy opioids, replaced by early feeding, early mobilization, opioid-sparing pain control, and careful fluid management.",
+    "id": 10
+  },
+  {
+    "chapter": 1,
+    "front": "What is the first principle that crosses every surgical specialty?",
+    "back": "Anatomy is the foundation. Name the structure that can be lost, know where it hides, and identify it before cutting near it.",
+    "id": 11
+  },
+  {
+    "chapter": 1,
+    "front": "Name three specialty-specific danger structures listed in the chapter.",
+    "back": "The recurrent laryngeal nerve for the thyroid surgeon, the ureter for the colorectal surgeon, and the facial nerve for the parotid surgeon.",
+    "id": 12
+  },
+  {
+    "chapter": 1,
+    "front": "According to the second shared principle, what determines healing?",
+    "back": "The handling of tissue: gentle dissection, control of bleeding, preserved blood supply, no tension on a repair, and clean approximation of layers.",
+    "id": 13
+  },
+  {
+    "chapter": 1,
+    "front": "How does the chapter frame surgical complications?",
+    "back": "Not as aberrations but as expected events whose early recognition defines good care, since the difference between rescue and disaster is measured in hours.",
+    "id": 14
+  },
+  {
+    "chapter": 1,
+    "front": "What is the fifth shared principle of surgery?",
+    "back": "The decision to operate must always be weighed against not operating, and the best surgeons are defined partly by the operations they decline.",
+    "id": 15
+  },
+  {
+    "chapter": 1,
+    "front": "Why are surgeons in Britain traditionally addressed as Mister rather than Doctor?",
+    "back": "Surgery descended from barber-surgeons who lacked the doctoral title, and as it became a learned profession surgeons reverted to Mister as a badge of distinct identity.",
+    "id": 16
+  },
+  {
+    "chapter": 2,
+    "front": "How does the chapter define general surgery's territory?",
+    "back": "Chiefly the abdomen and its contents, the alimentary tract from lower esophagus to rectum, the abdominal wall, the breast and soft tissue, and acute emergencies.",
+    "id": 17
+  },
+  {
+    "chapter": 2,
+    "front": "Why has general surgery shed territory over the past century?",
+    "back": "As diseases of individual abdominal organs grew complex enough to demand full-time mastery, dedicated specialties branched from the general surgical trunk.",
+    "id": 18
+  },
+  {
+    "chapter": 2,
+    "front": "What remains at the center of core general surgery?",
+    "back": "The common operations of the gallbladder, appendix, hernia, and bowel, plus the emergency care of the acute abdomen.",
+    "id": 19
+  },
+  {
+    "chapter": 2,
+    "front": "What is the classic indication for elective gallbladder surgery?",
+    "back": "Symptomatic gallstones, since stones that caused one attack tend to cause another. Incidental asymptomatic stones are usually left alone.",
+    "id": 20
+  },
+  {
+    "chapter": 2,
+    "front": "How are selected uncomplicated cases of appendicitis now managed?",
+    "back": "With antibiotics alone in carefully chosen patients, rather than immediate appendectomy.",
+    "id": 21
+  },
+  {
+    "chapter": 2,
+    "front": "Why is a femoral hernia usually repaired even when nearly asymptomatic?",
+    "back": "It carries a high enough risk of strangulation that repair is generally advised even when it causes little trouble.",
+    "id": 22
+  },
+  {
+    "chapter": 2,
+    "front": "What is the signature operation of modern general surgery?",
+    "back": "Laparoscopic cholecystectomy, removal of the gallbladder through several small ports under camera guidance, one of the most common abdominal operations in the world.",
+    "id": 23
+  },
+  {
+    "chapter": 2,
+    "front": "What is the critical view of safety?",
+    "back": "A state in which only the cystic duct and cystic artery are seen entering the gallbladder and its base has been cleared off the liver.",
+    "id": 24
+  },
+  {
+    "chapter": 2,
+    "front": "What are the boundaries of the triangle of Calot?",
+    "back": "The cystic duct, the common hepatic duct, and the liver edge.",
+    "id": 25
+  },
+  {
+    "chapter": 2,
+    "front": "What single technical idea transformed hernia repair?",
+    "back": "The tension-free repair, which reinforces the defect with a sheet of prosthetic mesh instead of sewing it closed under tension.",
+    "id": 26
+  },
+  {
+    "chapter": 2,
+    "front": "What three requirements make a bowel anastomosis safe?",
+    "back": "A good blood supply to both ends, no tension across the join, and accurate approximation of the bowel walls layer to layer.",
+    "id": 27
+  },
+  {
+    "chapter": 2,
+    "front": "What is damage control surgery?",
+    "back": "A deliberately abbreviated operation controlling bleeding and contamination fast, leaving the abdomen temporarily closed, with definitive repair deferred until after resuscitation in intensive care.",
+    "id": 28
+  },
+  {
+    "chapter": 2,
+    "front": "Which structure is the classic danger point in colonic and pelvic surgery?",
+    "back": "The ureter, which runs near the sigmoid colon and rectum and crosses the pelvic brim by the common iliac bifurcation.",
+    "id": 29
+  },
+  {
+    "chapter": 2,
+    "front": "What is the most feared complication of bowel surgery, and how does it present?",
+    "back": "Anastomotic leak, presenting several days postoperatively with fever, rising heart rate, abdominal pain, and a rising white cell count.",
+    "id": 30
+  },
+  {
+    "chapter": 2,
+    "front": "What is the acute care surgery model?",
+    "back": "A team gathering emergency general surgery, trauma, and surgical critical care, ensuring an in-house surgical team for the acutely ill and injured.",
+    "id": 31
+  },
+  {
+    "chapter": 2,
+    "front": "How long is a general surgery residency in the American model?",
+    "back": "Five clinical years, building a broad case log across the abdomen, breast and soft tissue, trauma, and critical care.",
+    "id": 32
+  },
+  {
+    "chapter": 3,
+    "front": "What organs and body regions define esophagogastric (foregut) surgery?",
+    "back": "It is the discipline of the esophagus and stomach, spanning the neck, the posterior mediastinum of the chest, and the upper abdomen, so it can operate across three body cavities in a single specialty.",
+    "id": 33
+  },
+  {
+    "chapter": 3,
+    "front": "When is antireflux surgery indicated for gastroesophageal reflux disease?",
+    "back": "Operation is reserved for symptoms persisting despite maximal medical therapy, patients who cannot tolerate or wish to stop lifelong medication, large or symptomatic hiatal hernias, and complications such as stricture, aspiration, or bleeding.",
+    "id": 34
+  },
+  {
+    "chapter": 3,
+    "front": "What is achalasia and what causes it?",
+    "back": "Achalasia is failure of the lower esophageal sphincter to relax with loss of peristalsis, caused by degeneration of the myenteric plexus. It presents with dysphagia to solids and liquids, regurgitation, and weight loss, confirmed by manometry.",
+    "id": 35
+  },
+  {
+    "chapter": 3,
+    "front": "How does a Nissen fundoplication differ from a Toupet fundoplication?",
+    "back": "The Nissen wrap encircles the esophagus completely, a full 360 degrees, while the Toupet encircles only the back two-thirds as a partial posterior wrap, chosen when esophageal motility is weak and a full wrap might obstruct.",
+    "id": 36
+  },
+  {
+    "chapter": 3,
+    "front": "What are the two forms of esophageal cancer and their risk factors?",
+    "back": "Adenocarcinoma arises in the lower esophagus from Barrett metaplasia and is linked to reflux and obesity. Squamous cell carcinoma arises higher and is linked to smoking and alcohol.",
+    "id": 37
+  },
+  {
+    "chapter": 3,
+    "front": "What is Barrett esophagus and why does it matter?",
+    "back": "Barrett esophagus is metaplasia of the lower esophageal lining from squamous to columnar epithelium under chronic reflux injury. It is the precursor to esophageal adenocarcinoma and is followed by endoscopic surveillance.",
+    "id": 38
+  },
+  {
+    "chapter": 3,
+    "front": "Name the three principal forms of esophagectomy.",
+    "back": "The Ivor Lewis uses an abdominal incision and right thoracotomy with a chest anastomosis. The transhiatal avoids the chest using abdomen and neck. The McKeown three-field uses abdomen, chest, and neck.",
+    "id": 39
+  },
+  {
+    "chapter": 3,
+    "front": "What is the Heller myotomy and why is a partial wrap usually added?",
+    "back": "The Heller myotomy is a longitudinal cut through the lower esophageal and upper gastric muscle that divides the sphincter while sparing mucosa. A partial Dor or Toupet wrap is added to prevent the reflux an unopposed myotomy would cause.",
+    "id": 40
+  },
+  {
+    "chapter": 3,
+    "front": "How is continuity restored after subtotal versus total gastrectomy?",
+    "back": "After subtotal gastrectomy the remnant stomach is joined to jejunum, usually as a Roux-en-Y gastrojejunostomy diverting bile. After total gastrectomy the esophagus is joined directly to jejunum as a Roux-en-Y esophagojejunostomy.",
+    "id": 41
+  },
+  {
+    "chapter": 3,
+    "front": "Why are the recurrent laryngeal nerves a key danger point in esophageal surgery?",
+    "back": "They run in the grooves between the trachea and esophagus in the neck. Injury during a cervical anastomosis or three-field dissection paralyzes a vocal cord, causing hoarseness, a weak cough, and a dangerous tendency to aspirate.",
+    "id": 42
+  },
+  {
+    "chapter": 3,
+    "front": "What is the blood supply of the gastric conduit and why is it fragile?",
+    "back": "After tubularization, the right gastroepiploic artery and its greater-curvature arcade become the sole feeding vessel. The conduit tip carrying the anastomosis is watershed tissue perfused at the end of the chain, so it is most prone to ischemia.",
+    "id": 43
+  },
+  {
+    "chapter": 3,
+    "front": "Why is an anastomotic leak uniquely dangerous after esophagectomy?",
+    "back": "The esophagus has no serosa to hold sutures and seal small defects, so its anastomosis is inherently unreliable. Leaks drain into the mediastinum or chest, which cannot wall off contamination, producing mediastinitis and sepsis that can be rapidly fatal.",
+    "id": 44
+  },
+  {
+    "chapter": 3,
+    "front": "What signs several days after esophagectomy suggest an anastomotic leak?",
+    "back": "A leak is often heralded by tachycardia, fever, a rising white count, or new atrial fibrillation. It is confirmed by contrast study or by imaging and endoscopy.",
+    "id": 45
+  },
+  {
+    "chapter": 3,
+    "front": "What is dumping syndrome and how is it first managed?",
+    "back": "Dumping follows rapid passage of undigested food into the small intestine, causing early cramping and lightheadedness from fluid shifts and later hypoglycemia from an insulin surge. It is managed first with small, frequent, low-sugar meals.",
+    "id": 46
+  },
+  {
+    "chapter": 3,
+    "front": "How has minimally invasive and robotic esophagectomy changed outcomes?",
+    "back": "Replacing the long thoracotomy and laparotomy with laparoscopic, thoracoscopic, or robotic access reduces pulmonary complications and speeds recovery without sacrificing the oncologic result. The robot suits the fine dissection and intrathoracic anastomosis.",
+    "id": 47
+  },
+  {
+    "chapter": 3,
+    "front": "What role does multimodal therapy play in foregut cancer treatment?",
+    "back": "Neoadjuvant chemoradiation before esophagectomy and perioperative chemotherapy around gastrectomy have improved survival over surgery alone. Surgery becomes one act within a longer treatment given when the patient is strongest and the tumor can be shrunk.",
+    "id": 48
+  },
+  {
+    "chapter": 4,
+    "front": "What three organs make up hepato-pancreato-biliary (HPB) surgery?",
+    "back": "HPB is the discipline of the liver, the pancreas, and the biliary tree, three organs sharing an anatomic crossroads in the right upper abdomen and regarded as the most technically demanding territory in general surgery.",
+    "id": 49
+  },
+  {
+    "chapter": 4,
+    "front": "Why is HPB surgery concentrated in high-volume centers?",
+    "back": "Outcomes for its signature operations improve steeply with surgeon and hospital volume, a relationship documented so consistently that regionalization of pancreatic and hepatic resection to high-volume centers has become policy in many health systems.",
+    "id": 50
+  },
+  {
+    "chapter": 4,
+    "front": "What are the two most common liver tumors that bring patients to hepatectomy?",
+    "back": "Hepatocellular carcinoma, the primary liver cancer usually arising on cirrhosis, and colorectal cancer metastatic to the liver, the most common indication for hepatectomy in many Western centers and potentially curable by resection.",
+    "id": 51
+  },
+  {
+    "chapter": 4,
+    "front": "How is the resectability of pancreatic ductal adenocarcinoma determined?",
+    "back": "By the tumor's relationship to surrounding vessels, which sorts patients into resectable, borderline resectable, and locally advanced categories. Involvement of the superior mesenteric artery most often renders the cancer unresectable.",
+    "id": 52
+  },
+  {
+    "chapter": 4,
+    "front": "What is the segmental basis of modern liver resection?",
+    "back": "Claude Couinaud divided the liver into eight functionally independent segments, each with its own portal inflow, hepatic artery, bile drainage, and hepatic venous outflow, allowing removal of a hemiliver, an extended resection, or single segments.",
+    "id": 53
+  },
+  {
+    "chapter": 4,
+    "front": "What does a pancreaticoduodenectomy (Whipple) remove and reconstruct?",
+    "back": "It removes the pancreatic head, duodenum, distal bile duct, gallbladder, and often part of the stomach. Reconstruction restores three drainage systems by joining the pancreas, bile duct, and stomach or duodenum to the intestine.",
+    "id": 54
+  },
+  {
+    "chapter": 4,
+    "front": "Why is the pancreatic anastomosis the most feared part of the Whipple?",
+    "back": "A soft, normal pancreas with a small duct heals unreliably and can leak activated digestive enzymes into the abdomen, making the pancreaticojejunostomy or pancreaticogastrostomy the most dangerous of the three reconstructions.",
+    "id": 55
+  },
+  {
+    "chapter": 4,
+    "front": "What is a distal pancreatectomy and its characteristic complication?",
+    "back": "It removes the body and tail of the pancreas, traditionally with splenectomy because the splenic vessels run with the gland. It needs no reconstruction, but leakage from the sealed cut stump is its characteristic complication.",
+    "id": 56
+  },
+  {
+    "chapter": 4,
+    "front": "What is the Roux-en-Y hepaticojejunostomy used for?",
+    "back": "It is the workhorse of biliary reconstruction, bringing a jejunal limb up to the bile or hepatic ducts to restore drainage after duct resection, injury repair, or choledochal cyst excision. It must be tension-free and mucosa-to-mucosa.",
+    "id": 57
+  },
+  {
+    "chapter": 4,
+    "front": "What is the most important arterial variant in HPB surgery?",
+    "back": "The replaced or accessory right hepatic artery, which in a minority arises from the superior mesenteric artery and runs behind the pancreatic head. Unrecognized division during a Whipple can devascularize the liver and the biliary anastomosis.",
+    "id": 58
+  },
+  {
+    "chapter": 4,
+    "front": "What is the Pringle maneuver?",
+    "back": "Compression of the hepatoduodenal ligament, which bundles the portal vein, hepatic artery, and bile duct, to control liver inflow bleeding during hepatic surgery.",
+    "id": 59
+  },
+  {
+    "chapter": 4,
+    "front": "Why is the neck of the pancreas a key danger point?",
+    "back": "It lies directly over the confluence of the superior mesenteric and splenic veins forming the portal vein. The surgeon tunnels behind the neck in front of this confluence, a plane usually free of crossing venous branches.",
+    "id": 60
+  },
+  {
+    "chapter": 4,
+    "front": "What is a postoperative pancreatic fistula and how does it endanger the patient?",
+    "back": "It is leakage of enzyme-rich fluid from the pancreatic anastomosis or stump, marked by high drain amylase late in the first week. The activated enzymes digest tissue and can erode nearby vessels, causing post-pancreatectomy hemorrhage.",
+    "id": 61
+  },
+  {
+    "chapter": 4,
+    "front": "What is a sentinel bleed and why does it matter?",
+    "back": "It is a small amount of blood, often in the drain, that warns a pancreatic fistula is eroding a nearby artery such as the gastroduodenal stump. It may precede a torrential hemorrhage by hours and demands prompt angiographic control.",
+    "id": 62
+  },
+  {
+    "chapter": 4,
+    "front": "What governs the risk of post-hepatectomy liver failure?",
+    "back": "The future liver remnant. The surgeon must leave enough functioning, well-vascularized, and adequately draining liver to sustain the patient while it regenerates, and a larger remnant is required when the liver is cirrhotic or chemotherapy-damaged.",
+    "id": 63
+  },
+  {
+    "chapter": 4,
+    "front": "How can the future liver remnant be grown before resection?",
+    "back": "Portal vein embolization occludes the portal branch to the side being removed, redirecting flow so the intended remnant hypertrophies over weeks. The more aggressive ALPPS splits hepatectomy into two staged operations for faster growth.",
+    "id": 64
+  },
+  {
+    "chapter": 5,
+    "front": "What region defines colorectal surgery, and what range of practice does it span?",
+    "back": "It is defined by the large bowel and its outlet, the colon, rectum, anus, and pelvic floor. Practice ranges from major pelvic cancer resections to small anorectal office procedures done under local anesthesia.",
+    "id": 65
+  },
+  {
+    "chapter": 5,
+    "front": "What is the intellectual signature of colorectal surgery?",
+    "back": "The balance between oncologic completeness and the preservation of continence, nerves, and quality of life. Almost every major decision turns on removing enough tissue to cure the disease while sparing enough function to leave the patient whole.",
+    "id": 66
+  },
+  {
+    "chapter": 5,
+    "front": "How does the treatment sequence differ between colon cancer and rectal cancer?",
+    "back": "Colon cancer is generally resected first, with chemotherapy added when nodes are involved. Rectal cancer is often treated with neoadjuvant chemoradiotherapy or total neoadjuvant therapy before surgery to shrink the tumor and improve the chance of a clear circumferential margin.",
+    "id": 67
+  },
+  {
+    "chapter": 5,
+    "front": "Why can surgery cure ulcerative colitis but only palliate Crohn disease?",
+    "back": "Ulcerative colitis is a mucosal disease confined to the colon and rectum, so removing them cures the intestinal disease. Crohn is transmural and can affect any part of the gut, so surgery only removes the problem segment while preserving bowel length.",
+    "id": 68
+  },
+  {
+    "chapter": 5,
+    "front": "What is complete mesocolic excision, and why does it matter oncologically?",
+    "back": "It is removal of the diseased colon within its intact mesenteric envelope, with a high ligation of the feeding vessel. This takes the tumor and its draining lymph nodes as one undisturbed package.",
+    "id": 69
+  },
+  {
+    "chapter": 5,
+    "front": "What is total mesorectal excision (TME)?",
+    "back": "It is sharp dissection of the rectum with its surrounding mesorectal fat and fascia as an intact unit, following the areolar plane. Because rectal cancer spreads within this envelope, removing it whole with a clear circumferential margin dramatically reduces local recurrence.",
+    "id": 70
+  },
+  {
+    "chapter": 5,
+    "front": "What determines the choice between low anterior resection and abdominoperineal resection?",
+    "back": "The sphincter-preservation decision. If an adequate distal margin can be obtained above the sphincter, a sphincter-preserving low anterior resection is done; if the tumor is too low or invades the sphincter, abdominoperineal resection with a permanent colostomy is required.",
+    "id": 71
+  },
+  {
+    "chapter": 5,
+    "front": "What is the signature reconstructive operation for ulcerative colitis and familial adenomatous polyposis?",
+    "back": "Restorative proctocolectomy with ileal pouch-anal anastomosis. The colon and rectum are removed and the terminal ileum is folded into a J-shaped reservoir sewn to the anal canal, curing the disease while preserving transanal defecation and avoiding a permanent stoma.",
+    "id": 72
+  },
+  {
+    "chapter": 5,
+    "front": "How is a chronic anal fissure that fails medical therapy cured?",
+    "back": "By lateral internal sphincterotomy, a partial division of the internal sphincter that relieves the spasm driving the fissure.",
+    "id": 73
+  },
+  {
+    "chapter": 5,
+    "front": "Why is the ureter a recurring danger point in pelvic colorectal surgery?",
+    "back": "Each ureter runs beneath the colonic mesentery and crosses the pelvic brim near the common iliac bifurcation, exactly where sigmoid and rectal dissection and high ligation of the inferior mesenteric artery proceed. Identifying and protecting it is a fixed operative step.",
+    "id": 74
+  },
+  {
+    "chapter": 5,
+    "front": "What does injury to the pelvic autonomic nerves during rectal mobilization cause?",
+    "back": "Urinary retention, retrograde ejaculation, impotence, and dyspareunia. These hypogastric and pelvic nerves govern bladder and sexual function, and following the mesorectal plane sharply under direct vision is what preserves them.",
+    "id": 75
+  },
+  {
+    "chapter": 5,
+    "front": "What is the marginal artery of Drummond, and why does it matter for anastomoses?",
+    "back": "It is the continuous arcade along the mesenteric border connecting the superior and inferior mesenteric territories, allowing one territory to perfuse another after a feeding vessel is divided. Watershed zones like the splenic flexure are vulnerable, and poorly perfused bowel will not heal a join.",
+    "id": 76
+  },
+  {
+    "chapter": 5,
+    "front": "What is the feared complication of colorectal surgery, and how is it mitigated at low anastomoses?",
+    "back": "The anastomotic leak, the failure of the join between two bowel ends. Because leak risk rises the lower the anastomosis, surgeons often protect a low pelvic join with a temporary diverting loop ileostomy that channels stool away until it heals.",
+    "id": 77
+  },
+  {
+    "chapter": 5,
+    "front": "What is low anterior resection syndrome?",
+    "back": "A cluster of urgency, frequency, clustering of stools, and incontinence caused by loss of the rectal reservoir. It is common after sphincter-preserving rectal surgery, even with a technically perfect anastomosis, and is a major determinant of quality of life.",
+    "id": 78
+  },
+  {
+    "chapter": 5,
+    "front": "What is pouchitis, and how is it managed?",
+    "back": "Pouchitis is inflammation of the ileal pouch and the most frequent long-term problem after ileal pouch-anal anastomosis. It is usually treated with antibiotics.",
+    "id": 79
+  },
+  {
+    "chapter": 5,
+    "front": "Who developed total mesorectal excision, and what was the key insight?",
+    "back": "Bill Heald in Basingstoke in the early 1980s argued rectal cancer recurred because surgeons tore through the mesorectum, and that removing the rectum within its intact mesorectal envelope by sharp areolar dissection would collapse local recurrence. TME later became the global standard.",
+    "id": 80
+  },
+  {
+    "chapter": 6,
+    "front": "What does the renaming from weight loss surgery to metabolic surgery record?",
+    "back": "The discovery that these operations improve type 2 diabetes and other metabolic disease chiefly through hormonal changes in the gut rather than through mechanical restriction alone. They are operations on the endocrine physiology of the gut that also produce weight loss.",
+    "id": 81
+  },
+  {
+    "chapter": 6,
+    "front": "Why is the gut considered an endocrine organ in metabolic surgery?",
+    "back": "The stomach and small intestine secrete a suite of hormones, including ghrelin, GLP-1, and peptide YY, that govern hunger, satiety, insulin release, and glucose handling. Rearranging the gut rearranges those signals, which is the basis of the operations' metabolic power.",
+    "id": 82
+  },
+  {
+    "chapter": 6,
+    "front": "What are the updated 2022 ASMBS and IFSO indications for metabolic surgery?",
+    "back": "Surgery is recommended at a body mass index of 35 or above regardless of comorbidity, and from 30 to 34.9 with type 2 diabetes or other metabolic disease uncontrolled by medical therapy, with thresholds adjusted downward for patients of Asian descent.",
+    "id": 83
+  },
+  {
+    "chapter": 6,
+    "front": "Which comorbidity most drives the indication for surgery, and what trial supports it?",
+    "back": "Type 2 diabetes, because surgery treats it so effectively. The STAMPEDE trial comparing surgery with intensive medical therapy showed surgery achieving glycemic targets and diabetes remission at rates medical management could not match.",
+    "id": 84
+  },
+  {
+    "chapter": 6,
+    "front": "Why is bariatric surgery delivered through a multidisciplinary program rather than a lone operator?",
+    "back": "Durable results depend on lifelong behavioral change, nutritional supplementation, and surveillance. A recognized center brings together the surgeon, dietitian, psychologist or psychiatrist, internist or endocrinologist, anesthesiologist, and coordinators who follow patients for years.",
+    "id": 85
+  },
+  {
+    "chapter": 6,
+    "front": "Why is the restriction versus malabsorption axis considered misleading?",
+    "back": "Real operations combine restriction and malabsorption, and their metabolic power comes largely from how they alter food delivery to the hormone-secreting gut. This changes levels of ghrelin, GLP-1, peptide YY, and other signals rather than working through either mechanism alone.",
+    "id": 86
+  },
+  {
+    "chapter": 6,
+    "front": "How is a sleeve gastrectomy performed, and why does it blunt hunger?",
+    "back": "A linear stapler is fired vertically from the antrum to the angle of His alongside a bougie, removing roughly three quarters of the stomach and leaving a narrow tube along the lesser curve. It removes the ghrelin-rich fundus, which blunts hunger.",
+    "id": 87
+  },
+  {
+    "chapter": 6,
+    "front": "What is the principal drawback of sleeve gastrectomy?",
+    "back": "It worsens gastroesophageal reflux and can cause de novo reflux and, over years, Barrett esophagus in some patients. A history of severe reflux therefore pushes the operative choice toward a bypass.",
+    "id": 88
+  },
+  {
+    "chapter": 6,
+    "front": "Describe the anatomy of a Roux-en-Y gastric bypass.",
+    "back": "A small 30 milliliter gastric pouch is connected to the distal jejunal (Roux) limb as a gastrojejunostomy, bypassing the remnant stomach and duodenum. The biliopancreatic limb carrying bile and pancreatic juice joins downstream at the jejunojejunostomy, where the streams meet to complete digestion.",
+    "id": 89
+  },
+  {
+    "chapter": 6,
+    "front": "What is one-anastomosis (mini) gastric bypass?",
+    "back": "A newer simplification creating a long gastric pouch and a single loop gastrojejunostomy without a second anastomosis. It trades some risk of bile reflux for a shorter, technically easier operation and has gained wide use internationally.",
+    "id": 90
+  },
+  {
+    "chapter": 6,
+    "front": "For whom is biliopancreatic diversion with duodenal switch reserved, and why?",
+    "back": "It combines a sleeve gastrectomy with a substantial intestinal bypass leaving a short common channel, producing the greatest weight loss and highest diabetes remission. Because it is the most malabsorptive and carries the greatest nutritional deficiency burden, it is reserved for the highest body mass and most severe disease.",
+    "id": 91
+  },
+  {
+    "chapter": 6,
+    "front": "Why was the laparoscopic adjustable gastric band largely abandoned?",
+    "back": "Once popular for its reversibility and low early risk, the band produced inferior long-term weight loss and a high rate of late complications such as slippage and erosion. It has been almost entirely abandoned in favor of the stapled operations.",
+    "id": 92
+  },
+  {
+    "chapter": 6,
+    "front": "Where does a sleeve gastrectomy leak most often occur, and why?",
+    "back": "At the uppermost point of the vertical staple line near the angle of His, where the tissue is thin and the blood supply is watershed. Any narrowing or twist downstream raises intraluminal pressure against the fresh staples, finding the weakest point at the top.",
+    "id": 93
+  },
+  {
+    "chapter": 6,
+    "front": "What is Petersen space, and why does internal hernia present late?",
+    "back": "Petersen space is the gap between the Roux limb mesentery and the transverse mesocolon behind it, one of the mesenteric defects created during bypass. Weight loss shrinks mesenteric fat and widens the openings months to years later, allowing bowel to herniate and obstruct.",
+    "id": 94
+  },
+  {
+    "chapter": 6,
+    "front": "Which nutritional deficiencies mandate lifelong supplementation after gastric bypass?",
+    "back": "Iron and vitamin B12 because the stomach and duodenum are bypassed, calcium and vitamin D with secondary bone loss, and thiamine, which can cause Wernicke encephalopathy with protracted vomiting. Lifelong supplementation with periodic laboratory surveillance is mandatory.",
+    "id": 95
+  },
+  {
+    "chapter": 6,
+    "front": "How did the discovery that gut surgery could cure diabetes come about?",
+    "back": "Surgeons noticed patients with type 2 diabetes leaving the hospital with normal blood sugars days after gastric bypass, before meaningful weight loss. Nicola Scopinaro and Walter Pories documented that the operation itself, not the weight loss, reversed diabetes, giving rise to the term metabolic surgery.",
+    "id": 96
+  },
+  {
+    "chapter": 7,
+    "front": "What is a hernia, and what makes hernia repair mechanically distinct from an anastomosis?",
+    "back": "A hernia is a defect in the abdominal wall through which a peritoneal sac and often bowel or omentum protrudes. Unlike an anastomosis that heals and simply functions, a hernia repair must hold against the pressure of every cough and lift for life, in tissue that already failed once.",
+    "id": 97
+  },
+  {
+    "chapter": 7,
+    "front": "How are groin hernias classified, and which type is more likely to strangulate?",
+    "back": "Groin hernias comprise inguinal hernias, which pass through the inguinal canal, and femoral hernias, which pass below the inguinal ligament through the femoral canal. Femoral hernias are more frequent in women and far more likely to strangulate because of their narrow neck.",
+    "id": 98
+  },
+  {
+    "chapter": 7,
+    "front": "What separates an indirect from a direct inguinal hernia anatomically?",
+    "back": "An indirect hernia follows the spermatic cord through the deep ring, lateral to the inferior epigastric vessels, along a persistent processus vaginalis. A direct hernia pushes through a weakened posterior canal floor medial to those vessels.",
+    "id": 99
+  },
+  {
+    "chapter": 7,
+    "front": "Define reducible, incarcerated, and strangulated hernias.",
+    "back": "A reducible hernia slides back into the abdomen with gentle pressure. An incarcerated hernia is stuck in the sac but still viable. A strangulated hernia is an incarcerated one whose blood supply is choked off, producing ischemia that progresses to gangrene, a surgical emergency.",
+    "id": 100
+  },
+  {
+    "chapter": 7,
+    "front": "Which small hernias can be watched, and which must be repaired whenever found?",
+    "back": "Small, minimally symptomatic inguinal hernias in older men may be safely watched, a strategy validated by watchful waiting trials. Femoral hernias are repaired whenever found, even when asymptomatic, because their narrow neck makes strangulation likely.",
+    "id": 101
+  },
+  {
+    "chapter": 7,
+    "front": "What is the Lichtenstein repair and why did it lower recurrence rates?",
+    "back": "The Lichtenstein tension-free repair reinforces the floor of the inguinal canal with a flat sheet of synthetic mesh sutured over the defect. Because it adds no tension to native tissue, it lowered recurrence sharply compared with earlier pure tissue repairs like Bassini, McVay, and Shouldice.",
+    "id": 102
+  },
+  {
+    "chapter": 7,
+    "front": "How do the TEP and TAPP laparoscopic groin repairs differ?",
+    "back": "The totally extraperitoneal repair (TEP) develops the space between peritoneum and abdominal wall without entering the peritoneal cavity. The transabdominal preperitoneal repair (TAPP) enters the abdomen, incises the peritoneum, and creates the same preperitoneal pocket from within. Both cover the whole weak groin with one large mesh.",
+    "id": 103
+  },
+  {
+    "chapter": 7,
+    "front": "Name the four mesh planes used in ventral and incisional hernia repair.",
+    "back": "Onlay (on top of the fascia), inlay (bridged across the defect, now largely abandoned), sublay or retromuscular (behind the muscle, in front of the posterior sheath), and intraperitoneal (inside the abdomen against the peritoneum, requiring a coated mesh).",
+    "id": 104
+  },
+  {
+    "chapter": 7,
+    "front": "Why is the retromuscular sublay (Rives-Stoppa) plane preferred for many repairs?",
+    "back": "It places the mesh in a well vascularized bed protected from the skin above and the viscera below, with intra-abdominal pressure holding it against the wall. This delivers low recurrence with fewer mesh complications.",
+    "id": 105
+  },
+  {
+    "chapter": 7,
+    "front": "What is the unifying idea of component separation, and what is the transversus abdominis release?",
+    "back": "Component separation incises one muscular layer so the remaining layers slide medially, advancing the rectus toward a tension-free midline. The transversus abdominis release (TAR) divides transversus abdominis and opens the retromuscular plane widely, releasing without skin flaps and creating a vast pocket for mesh.",
+    "id": 106
+  },
+  {
+    "chapter": 7,
+    "front": "What is the myopectineal orifice of Fruchaud and why does it matter?",
+    "back": "It is the single oval region of the lower abdominal wall through which every groin hernia (indirect, direct, and femoral) must pass. It is the conceptual foundation of preperitoneal repair, because a mesh covering the whole orifice protects against all three hernia types at once.",
+    "id": 107
+  },
+  {
+    "chapter": 7,
+    "front": "Which three nerves are at risk in open groin surgery, and what does injury cause?",
+    "back": "The ilioinguinal and iliohypogastric nerves, and the genital branch of the genitofemoral nerve. Entrapment or division of any of them produces the burning, numbness, or lancinating pain of inguinodynia, the chronic postoperative groin pain.",
+    "id": 108
+  },
+  {
+    "chapter": 7,
+    "front": "Contrast the triangle of doom and the triangle of pain in laparoscopic repair.",
+    "back": "The triangle of doom, bounded by the vas deferens medially and gonadal vessels laterally, contains the external iliac artery and vein, so fixation there risks catastrophic hemorrhage. The triangle of pain, lateral to the gonadal vessels, contains the lateral femoral cutaneous and femoral branch nerves. Both are no-fixation zones.",
+    "id": 109
+  },
+  {
+    "chapter": 7,
+    "front": "What are the two signature complications of hernia surgery?",
+    "back": "Recurrence, which follows repairs done under tension or with too little mesh overlap, and chronic groin pain (inguinodynia) from nerve entrapment or inflammatory scar around mesh. These two outcomes define the field's outcome measures.",
+    "id": 110
+  },
+  {
+    "chapter": 7,
+    "front": "How is loss of domain managed before reconstruction?",
+    "back": "Loss of domain is when a hernia grows so large its contents no longer fit in the abdomen. Preoperative botulinum toxin paralyzes and lengthens the lateral wall muscles, and progressive preoperative pneumoperitoneum gradually re-expands the cavity, making closure achievable.",
+    "id": 111
+  },
+  {
+    "chapter": 7,
+    "front": "What is the clearest modern advance in complex abdominal wall reconstruction?",
+    "back": "Robotic abdominal wall reconstruction, which brings the transversus abdominis release within a minimally invasive approach. It preserves the wide retromuscular dissection and large mesh placement of the open operation while sparing the patient the large wound and its infection risk.",
+    "id": 112
+  },
+  {
+    "chapter": 8,
+    "front": "What defines surgical oncology as a specialty?",
+    "back": "It is defined not by a body region or organ but by a disease, cancer, which it follows wherever it arises. Its unifying expertise is the oncologic resection, performed to a set of rules that govern how a cancer must be cut out to cure rather than merely debulk.",
+    "id": 113
+  },
+  {
+    "chapter": 8,
+    "front": "What is the role of the multidisciplinary tumor board in surgical oncology?",
+    "back": "The tumor board, where pathologist, radiologist, surgeon, and medical and radiation oncologists review each case together, decides who is treated in what order. The surgeon must know when the knife is right, when it must wait for neoadjuvant therapy, and when it should follow as consolidation.",
+    "id": 114
+  },
+  {
+    "chapter": 8,
+    "front": "Which malignancies remain distinctively the surgical oncologist's own territory?",
+    "back": "The tumors that do not belong to a single organ specialty: soft tissue and retroperitoneal sarcomas, cutaneous melanoma and complex skin cancers, and peritoneal surface malignancies. These are the focus of dedicated Complex General Surgical Oncology fellowship.",
+    "id": 115
+  },
+  {
+    "chapter": 8,
+    "front": "What is the unplanned excision, and which masses warrant biopsy first?",
+    "back": "An unplanned excision is removing what appears benign only for pathology to reveal a sarcoma, leaving contaminated planes. Any soft tissue mass that is deep to fascia, larger than about five centimeters, or growing deserves imaging and planned biopsy before removal.",
+    "id": 116
+  },
+  {
+    "chapter": 8,
+    "front": "What single measurement governs the surgical management of melanoma?",
+    "back": "The Breslow thickness of the primary lesion. It dictates both the width of the excision margin and whether the regional nodes must be sampled, separating a thin melanoma cured by excision from a thicker one needing nodal staging and systemic therapy.",
+    "id": 117
+  },
+  {
+    "chapter": 8,
+    "front": "What are peritoneal surface malignancies, and how are they now approached?",
+    "back": "They include peritoneal carcinomatosis of appendiceal, colorectal, and ovarian primaries, peritoneal mesothelioma, and pseudomyxoma peritonei, where mucin-producing tumor slowly fills the abdomen. Once regarded as uniformly terminal, selected cases are now approached with curative intent.",
+    "id": 118
+  },
+  {
+    "chapter": 8,
+    "front": "Define R0, R1, and R2 resections.",
+    "back": "R0 means no tumor at the inked edge of the specimen under the microscope. R1 means microscopic tumor at the margin. R2 means gross tumor left behind. The R0 resection is the goal of a curative cancer operation.",
+    "id": 119
+  },
+  {
+    "chapter": 8,
+    "front": "What is a wide local excision and how is its margin chosen?",
+    "back": "It removes a tumor together with a cuff of surrounding normal tissue calculated to encompass microscopic extension beyond the visible mass. The margin width is matched to tumor biology, for example one centimeter for a thin melanoma, wider for a thicker one, and planned in three dimensions for a sarcoma.",
+    "id": 120
+  },
+  {
+    "chapter": 8,
+    "front": "Why is en bloc removal a governing oncologic principle?",
+    "back": "It takes the tumor and any structure it invades as a single uninterrupted specimen rather than cutting across the tumor to separate it from an adherent organ. Dividing tissue through cancer seeds the field, so the invaded structure comes out with the tumor.",
+    "id": 121
+  },
+  {
+    "chapter": 8,
+    "front": "What is the sentinel lymph node biopsy and what idea does it rest on?",
+    "back": "Lymph from a tumor drains first to one or a few sentinel nodes before reaching the rest of the basin, so their pathology predicts the whole basin. A tracer, dye, or fluorescent agent identifies that node, and if it is negative the patient is spared a complete lymphadenectomy.",
+    "id": 122
+  },
+  {
+    "chapter": 8,
+    "front": "What morbidity follows a complete regional lymphadenectomy?",
+    "back": "Removing an entire nodal basin disrupts lymphatic drainage and produces lymphedema, the chronic, sometimes disabling swelling of a limb, along with seromas that collect under the flaps and wound problems in the thin flaps raised over the basin. Sentinel node biopsy was devised to avoid this.",
+    "id": 123
+  },
+  {
+    "chapter": 8,
+    "front": "What is cytoreductive surgery with HIPEC, and for whom is it used?",
+    "back": "Cytoreduction strips every visible tumor deposit from the peritoneal surfaces, then heated chemotherapy is circulated through the cavity to destroy microscopic disease. In selected patients with pseudomyxoma peritonei, peritoneal mesothelioma, or limited carcinomatosis, it has turned a fatal condition into a survivable one.",
+    "id": 124
+  },
+  {
+    "chapter": 8,
+    "front": "Why must the tumor pseudocapsule never be entered?",
+    "back": "The compressed rim of reactive tissue around a tumor looks like a capsule but is infiltrated by microscopic tumor fingers. Dissecting along it, an enucleation, leaves disease behind and virtually guarantees local recurrence. The correct plane lies outside it in normal tissue.",
+    "id": 125
+  },
+  {
+    "chapter": 8,
+    "front": "What is the doctrine of the biopsy tract?",
+    "back": "Because sampling a tumor can seed cells along the track the instrument travels, the biopsy must be planned by the surgeon who will later resect and placed in line with the future incision, so the entire track can be excised en bloc with the specimen.",
+    "id": 126
+  },
+  {
+    "chapter": 8,
+    "front": "What is isolated limb perfusion, and when is it used?",
+    "back": "It delivers high-dose chemotherapy, classically melphalan with tumor necrosis factor, to a limb while isolating its blood supply to keep the drug out of the systemic circulation. It treats melanoma in-transit metastases or unresectable limb sarcoma, sparing amputation in selected cases.",
+    "id": 127
+  },
+  {
+    "chapter": 8,
+    "front": "Who developed the sentinel lymph node concept and how?",
+    "back": "Donald Morton, at the John Wayne Cancer Institute in the 1970s and 1980s, injected vital blue dye around melanomas and traced the lymphatic channel to the first blue-stained node. His 1992 report showed the sentinel node reliably predicted the rest of the basin, and the idea spread rapidly to breast cancer.",
+    "id": 128
+  },
+  {
+    "chapter": 9,
+    "front": "What defines the territory of endocrine surgery?",
+    "back": "It is defined by function rather than region, covering the hormone-producing thyroid, parathyroid, and adrenal glands and the neuroendocrine cells of the pancreas and gut. What unites these organs is that each secretes a chemical messenger measurable in the blood.",
+    "id": 129
+  },
+  {
+    "chapter": 9,
+    "front": "How is a thyroid nodule evaluated to decide on surgery?",
+    "back": "With ultrasound characterization and fine needle aspiration cytology graded by the Bethesda system. Nodules with malignant or suspicious cytology, or large compressive or substernal nodules, come to operation.",
+    "id": 130
+  },
+  {
+    "chapter": 9,
+    "front": "What are the main types of thyroid cancer and their behavior?",
+    "back": "Papillary and follicular (differentiated) cancers are usually indolent and highly curable. Medullary carcinoma arises from calcitonin-secreting parafollicular cells and may be part of a MEN syndrome. Anaplastic carcinoma is among the most lethal human cancers.",
+    "id": 131
+  },
+  {
+    "chapter": 9,
+    "front": "What biochemical disorder defines primary hyperparathyroidism, and what is the only cure?",
+    "back": "One or more parathyroid glands autonomously oversecrete parathyroid hormone, driving serum calcium up. Parathyroidectomy is the only cure and durably corrects the biochemical disorder. The classic symptom mnemonic is stones, bones, groans, and psychiatric moans.",
+    "id": 132
+  },
+  {
+    "chapter": 9,
+    "front": "What do functioning adrenal cortical adenomas secrete, and what syndromes result?",
+    "back": "Aldosterone excess causes hypertension and hypokalemia in Conn syndrome, and cortisol excess causes Cushing syndrome. Either is an indication to remove the gland once the biochemical source is localized.",
+    "id": 133
+  },
+  {
+    "chapter": 9,
+    "front": "How does intraoperative parathyroid hormone monitoring confirm cure?",
+    "back": "Because the hormone has a short half-life, a fall of more than half from baseline within about ten minutes of removing the gland confirms the source is gone. This converts bilateral exploration into a focused, directed procedure.",
+    "id": 134
+  },
+  {
+    "chapter": 9,
+    "front": "What are the two minimally invasive approaches to adrenalectomy?",
+    "back": "The laparoscopic transabdominal approach enters through the peritoneal cavity. The posterior retroperitoneoscopic approach enters from the back with the patient prone, avoiding the abdomen and reaching both glands without repositioning.",
+    "id": 135
+  },
+  {
+    "chapter": 9,
+    "front": "Why is early control of the adrenal vein the technical heart of adrenalectomy?",
+    "back": "It prevents bleeding from a friable, richly vascular gland, and in a pheochromocytoma it interrupts the flood of catecholamines into the circulation, stabilizing the patient hemodynamically.",
+    "id": 136
+  },
+  {
+    "chapter": 9,
+    "front": "Where is the recurrent laryngeal nerve most vulnerable during thyroidectomy?",
+    "back": "Just deep to the ligament of Berry, the dense connective tissue binding the thyroid to the trachea, where the nerve enters the larynx and lies closest to the gland. Injury paralyzes the vocal cord and produces a hoarse voice.",
+    "id": 137
+  },
+  {
+    "chapter": 9,
+    "front": "What does injury to the external branch of the superior laryngeal nerve cause?",
+    "back": "It weakens the high notes and projection of the voice because the nerve supplies the cricothyroid muscle. It runs near the superior thyroid vessels at the superior pole, a subtle injury with a large effect on singers and speakers.",
+    "id": 138
+  },
+  {
+    "chapter": 9,
+    "front": "How do parathyroid glands typically fail after thyroidectomy, and how is this salvaged?",
+    "back": "They are usually devascularized rather than cut, stripped of the blood supply that runs largely from the inferior thyroid artery. A devascularized gland is diced and reimplanted into a muscle where it can regain blood supply.",
+    "id": 139
+  },
+  {
+    "chapter": 9,
+    "front": "Why is the right adrenal vein the classic danger point in adrenal surgery?",
+    "back": "It is a stubby vessel draining straight into the inferior vena cava over only a few millimeters, so a tear bleeds directly from the cava and is hard to control. The left adrenal vein takes a longer, safer course into the left renal vein.",
+    "id": 140
+  },
+  {
+    "chapter": 9,
+    "front": "Why must beta blockade never precede alpha blockade in pheochromocytoma preparation?",
+    "back": "Blocking beta receptors first leaves alpha receptors unopposed and can provoke a hypertensive crisis. Alpha blockade with an agent such as phenoxybenzamine is started one to two weeks ahead, with beta blockade added afterward if needed.",
+    "id": 141
+  },
+  {
+    "chapter": 9,
+    "front": "Why do patients need steroid replacement after removal of a cortisol-secreting adrenal tumor?",
+    "back": "The tumor suppresses the opposite gland and the pituitary axis, so removing it can cause an adrenal crisis. Steroids are replaced after surgery and weaned slowly as the suppressed axis recovers.",
+    "id": 142
+  },
+  {
+    "chapter": 9,
+    "front": "What is intraoperative nerve monitoring in thyroid surgery?",
+    "back": "An electrode placed on the endotracheal tube detects the electrical signal of the recurrent laryngeal nerve, letting the surgeon map its course and confirm its function, with continuous monitoring warning of traction before injury becomes permanent.",
+    "id": 143
+  },
+  {
+    "chapter": 9,
+    "front": "Which surgeon tamed thyroidectomy, and what did he discover about the gland?",
+    "back": "Emil Theodor Kocher of Bern drove thyroidectomy mortality below one percent with meticulous technique, earning the 1909 Nobel Prize. He observed that total removal caused cachexia strumipriva, now recognized as surgical hypothyroidism.",
+    "id": 144
+  },
+  {
+    "chapter": 10,
+    "front": "What defines the scope of breast surgery?",
+    "back": "It treats the diseases of the breast and its draining axillary lymphatics, defined by a mission rather than a region: the management of breast cancer and the benign conditions that can mimic or precede it.",
+    "id": 145
+  },
+  {
+    "chapter": 10,
+    "front": "How has the central operation of breast surgery changed over the past century?",
+    "back": "It has grown smaller even as results improved, inverting the usual surgical instinct. Survival is governed by tumor biology and bloodstream spread far more than by the extent of the local operation, so surgeons remove as little as possible.",
+    "id": 146
+  },
+  {
+    "chapter": 10,
+    "front": "What is ductal carcinoma in situ, and why is it treated differently from invasive cancer?",
+    "back": "It is malignant cells confined within the ducts, unable to metastasize until they breach the basement membrane. It is not itself life threatening but is a genuine precursor, treated with excision, usually with radiation, to prevent progression.",
+    "id": 147
+  },
+  {
+    "chapter": 10,
+    "front": "Which lesions count as high-risk breast lesions, and why are they often excised?",
+    "back": "Atypical ductal hyperplasia, atypical lobular hyperplasia, and lobular carcinoma in situ. They are not cancers but raise future risk and may sit beside an unsampled cancer, so they are frequently excised to be certain of what surrounds them.",
+    "id": 148
+  },
+  {
+    "chapter": 10,
+    "front": "What risk does a BRCA mutation carry, and how much does risk-reducing mastectomy lower it?",
+    "back": "A BRCA1 or BRCA2 carrier may face a lifetime breast cancer risk approaching or exceeding sixty percent. Bilateral risk-reducing mastectomy lowers that risk by roughly ninety percent, weighed against intensive surveillance.",
+    "id": 149
+  },
+  {
+    "chapter": 10,
+    "front": "What is the governing principle of breast-conserving surgery?",
+    "back": "The clear margin: the specimen must come out with no cancer touching its inked surface, because a positive margin predicts local recurrence and mandates re-excision. The conserved breast is then treated with radiation to eliminate microscopic disease.",
+    "id": 150
+  },
+  {
+    "chapter": 10,
+    "front": "What established breast conservation as the standard of care for early breast cancer?",
+    "back": "Landmark randomized trials showed that breast conservation paired with radiation yields survival equal to mastectomy for suitable tumors. This proven equivalence, not mere cosmetic preference, made it the standard for most early cancers.",
+    "id": 151
+  },
+  {
+    "chapter": 10,
+    "front": "How do skin-sparing and nipple-sparing mastectomy differ?",
+    "back": "Skin-sparing mastectomy removes breast and nipple through a smaller incision while preserving the skin envelope for immediate reconstruction. Nipple-sparing mastectomy goes further, preserving the entire envelope including the nipple and areola when oncologically safe.",
+    "id": 152
+  },
+  {
+    "chapter": 10,
+    "front": "What is sentinel lymph node biopsy and what did it replace?",
+    "back": "It identifies the first node or nodes draining the tumor using a radioactive tracer, blue dye, or both. If that node is cancer-free, the axilla likely is too. It replaced routine axillary dissection for node-negative disease, sparing arm morbidity.",
+    "id": 153
+  },
+  {
+    "chapter": 10,
+    "front": "What injury results from division of the long thoracic nerve during axillary surgery?",
+    "back": "A winged scapula, in which the denervated serratus anterior lets the shoulder blade stand away from the back and the arm cannot be raised fully overhead.",
+    "id": 154
+  },
+  {
+    "chapter": 10,
+    "front": "What does the intercostobrachial nerve supply, and what follows its division?",
+    "back": "It is a sensory branch of the second intercostal nerve crossing the axilla to the skin of the upper inner arm. It is the structure most often sacrificed, and its division leaves the characteristic numbness of the inner arm after axillary surgery.",
+    "id": 155
+  },
+  {
+    "chapter": 10,
+    "front": "Why does the axillary vein mark the ceiling of axillary dissection?",
+    "back": "It forms the superior boundary beyond which the surgeon does not go, because injury causes serious bleeding and dissection above it adds no oncologic benefit while raising the risk of lymphedema.",
+    "id": 156
+  },
+  {
+    "chapter": 10,
+    "front": "What are the most common and most feared complications of breast and axillary surgery?",
+    "back": "Seroma, a serous fluid collection in the dead space, is the most common and resolves with aspiration and time. Lymphedema, chronic arm swelling from disrupted axillary lymphatics, is feared for its permanence and is worse after full dissection plus radiation.",
+    "id": 157
+  },
+  {
+    "chapter": 10,
+    "front": "What is neoadjuvant therapy and how can it change the operation?",
+    "back": "It is systemic therapy given before surgery. It can shrink a tumor enough to convert a mastectomy into breast conservation and can render an involved axilla clinically negative, changing what operation is performed and how nodes are assessed.",
+    "id": 158
+  },
+  {
+    "chapter": 10,
+    "front": "What is the ACOSOG Z0011 concept in axillary de-escalation?",
+    "back": "The recognition that many women with limited sentinel node involvement who have breast conservation and radiation gain nothing from completion axillary dissection, sparing them its morbidity without compromising outcomes.",
+    "id": 159
+  },
+  {
+    "chapter": 10,
+    "front": "How did Bernard Fisher overturn the Halsted radical mastectomy?",
+    "back": "He argued breast cancer was systemic from an early point, spreading through the bloodstream rather than marching through tissues. His randomized trials, most famously NSABP B-06, showed lumpectomy with radiation matched mastectomy for survival.",
+    "id": 160
+  },
+  {
+    "chapter": 11,
+    "front": "What defines trauma and acute care surgery as a specialty?",
+    "back": "It is defined by the acuity of its patients rather than by an organ or region, organized around time. It unites care of the injured, emergency general surgery, and surgical critical care.",
+    "id": 161
+  },
+  {
+    "chapter": 11,
+    "front": "What is the intellectual core method of trauma surgery?",
+    "back": "Treatment before certainty: the surgeon begins with a dying patient and a rapid, rehearsed system to find and stop whatever is killing them, then refines the diagnosis as resuscitation proceeds.",
+    "id": 162
+  },
+  {
+    "chapter": 11,
+    "front": "How do blunt and penetrating trauma differ in injury pattern?",
+    "back": "Blunt trauma spreads energy widely and tends to cause solid organ injury, fractures, and deceleration injuries. Penetrating trauma follows a track, and the structures along that track drive the decision to operate.",
+    "id": 163
+  },
+  {
+    "chapter": 11,
+    "front": "What single variable most governs the indication to operate in trauma?",
+    "back": "Hemodynamic stability. A patient who stays stable may be managed nonoperatively or by angiography, while a patient who remains unstable despite blood goes to the operating room without a complete diagnosis.",
+    "id": 164
+  },
+  {
+    "chapter": 11,
+    "front": "List the nontrauma emergencies of emergency general surgery.",
+    "back": "Perforated viscus, bowel obstruction from adhesions or incarcerated hernia, mesenteric ischemia, and necrotizing soft tissue infection. Each brings patients to operation for source control or restoration of blood supply.",
+    "id": 165
+  },
+  {
+    "chapter": 11,
+    "front": "What is the signature operation of trauma surgery and its purpose?",
+    "back": "The exploratory laparotomy for hemorrhage or contamination. Its purpose is control rather than reconstruction, packing all four quadrants then removing packs region by region to stop bleeding and spillage.",
+    "id": 166
+  },
+  {
+    "chapter": 11,
+    "front": "What is damage control surgery?",
+    "back": "An abbreviated operation for physiologically depleted patients that stops bleeding and contamination, packs the abdomen, leaves bowel in discontinuity, places a temporary closure, and returns the patient to the ICU for a planned re-operation.",
+    "id": 167
+  },
+  {
+    "chapter": 11,
+    "front": "What is a resuscitative thoracotomy and when is it used?",
+    "back": "A left anterolateral chest incision to relieve tamponade, control a cardiac or pulmonary wound, and cross-clamp the descending aorta. It is a last resort for penetrating injury with signs of life lost moments before.",
+    "id": 168
+  },
+  {
+    "chapter": 11,
+    "front": "What is REBOA and what does it achieve?",
+    "back": "Resuscitative endovascular balloon occlusion of the aorta. A femoral catheter balloon is inflated in the aorta above the bleeding to redirect blood to the heart and brain, buying minutes without opening the chest or abdomen.",
+    "id": 169
+  },
+  {
+    "chapter": 11,
+    "front": "Describe the three zones of the neck for penetrating injury.",
+    "back": "Zone I, below the cricoid, holds the great vessels and is hard to expose. Zone II, the central region, is readily explored. Zone III, high near the skull base, is hard to reach and suits angiographic control.",
+    "id": 170
+  },
+  {
+    "chapter": 11,
+    "front": "How are retroperitoneal hematomas managed by zone?",
+    "back": "Central zone I over the aorta and vena cava is explored. Lateral zone II over the kidney from blunt injury is left alone. Pelvic zone III over the iliac vessels from blunt injury is left alone to avoid uncontrollable venous bleeding.",
+    "id": 171
+  },
+  {
+    "chapter": 11,
+    "front": "What is the missed injury and how does the specialty guard against it?",
+    "back": "Injuries hidden behind obvious ones in a rapidly examined patient. The secondary survey, a head-to-toe reexamination once threats are controlled, and the later tertiary survey are designed to catch them.",
+    "id": 172
+  },
+  {
+    "chapter": 11,
+    "front": "What is the lethal triad and why does it matter?",
+    "back": "Hypothermia, acidosis, and coagulopathy. Each impairs clotting and worsens shock, closing a vicious spiral that can kill a patient whose anatomic injuries were survivable. Damage control was invented to interrupt it.",
+    "id": 173
+  },
+  {
+    "chapter": 11,
+    "front": "What is abdominal compartment syndrome?",
+    "back": "Bowel swelling and fluid raise pressure in the closed abdomen until it compresses the vena cava, splints the diaphragm, and shuts down the kidneys. It is relieved by opening the abdomen, one reason damage control leaves it open.",
+    "id": 174
+  },
+  {
+    "chapter": 11,
+    "front": "What are the key principles of damage control resuscitation?",
+    "back": "Balanced ratios of red cells, plasma, and platelets rather than crystalloid, permissive hypotension until surgical control, whole blood, and early tranexamic acid, which reduces death from bleeding.",
+    "id": 175
+  },
+  {
+    "chapter": 11,
+    "front": "What is the FAST examination and who popularized the golden hour?",
+    "back": "FAST is focused assessment with sonography for trauma, detecting free blood in the abdomen or pericardium at the bedside in seconds. The golden hour was popularized by Baltimore trauma surgeon R Adams Cowley.",
+    "id": 176
+  },
+  {
+    "chapter": 12,
+    "front": "What technology made cardiac surgery possible?",
+    "back": "Cardiopulmonary bypass, the heart-lung machine that takes over circulation and gas exchange so the surgeon can stop, open, and repair the heart in a still and bloodless field. Every signature operation descends from it.",
+    "id": 177
+  },
+  {
+    "chapter": 12,
+    "front": "How does cardiac surgery differ from thoracic surgery?",
+    "back": "Cardiac surgery concentrates on the heart, aortic root and arch, and mechanical circulatory support, while thoracic surgery is the surgery of the lungs, esophagus, and mediastinum. They share the chest and sometimes a combined residency.",
+    "id": 178
+  },
+  {
+    "chapter": 12,
+    "front": "When is coronary artery bypass grafting favored over stenting?",
+    "back": "When disease is diffuse and multivessel, when the left main coronary artery is significantly stenosed, and particularly in diabetic patients with multivessel disease, in whom trials show a survival advantage over stenting.",
+    "id": 179
+  },
+  {
+    "chapter": 12,
+    "front": "What is the durability standard of coronary bypass?",
+    "back": "The left internal mammary artery anastomosed to the left anterior descending artery. Patency remains above ninety percent a decade later, and it supplies the front of the left ventricle, driving much of the survival benefit.",
+    "id": 180
+  },
+  {
+    "chapter": 12,
+    "front": "Compare mechanical and bioprosthetic valve prostheses.",
+    "back": "A mechanical valve of pyrolytic carbon lasts indefinitely but requires lifelong anticoagulation. A bioprosthetic tissue valve needs no anticoagulation but wears out over ten to twenty years.",
+    "id": 181
+  },
+  {
+    "chapter": 12,
+    "front": "Why is the mitral valve repaired rather than replaced when possible?",
+    "back": "A repaired native mitral valve outperforms any prosthesis, preserving ventricular function and freeing the patient from anticoagulation. Repair reshapes leaflet tissue, fashions artificial chordae, and cinches an annuloplasty ring.",
+    "id": 182
+  },
+  {
+    "chapter": 12,
+    "front": "What is the Bentall operation?",
+    "back": "Replacement of the entire aortic root with a composite graft and reimplantation of the coronary arteries as small buttons of aortic wall sewn into the graft, used when an aneurysm or dissection involves the root.",
+    "id": 183
+  },
+  {
+    "chapter": 12,
+    "front": "Why is aortic dissection involving the ascending aorta an emergency?",
+    "back": "It must be operated on within hours to prevent rupture into the pericardium, occlusion of the coronary or brain vessels, or catastrophic valve failure. The repair threshold is lower in connective tissue disorders like Marfan syndrome.",
+    "id": 184
+  },
+  {
+    "chapter": 12,
+    "front": "What is a left ventricular assist device and its roles?",
+    "back": "A mechanical pump implanted at the apex of the left ventricle that ejects blood into the aorta. It serves either as a bridge to transplantation or as permanent destination therapy in end-stage heart failure.",
+    "id": 185
+  },
+  {
+    "chapter": 12,
+    "front": "What is the maze procedure?",
+    "back": "A surgical treatment of atrial fibrillation that creates a pattern of scar lines in the atria to channel electrical activity along a fixed path and restore normal rhythm, often added to another cardiac operation.",
+    "id": 186
+  },
+  {
+    "chapter": 12,
+    "front": "Why is the atheromatous ascending aorta a danger point?",
+    "back": "Cannulation or clamping of a plaque-laden aorta can dislodge debris that travels to the brain and causes a stroke, which is why surgeons image the aorta and sometimes choose alternative cannulation sites.",
+    "id": 187
+  },
+  {
+    "chapter": 12,
+    "front": "How can valve surgery cause complete heart block?",
+    "back": "The atrioventricular node and bundle of His lie in the floor of the right atrium near the aortic annulus and membranous septum. A misplaced suture can crush this conduction tissue, causing heart block needing a permanent pacemaker.",
+    "id": 188
+  },
+  {
+    "chapter": 12,
+    "front": "Why do the coronary ostia and phrenic nerves require vigilance?",
+    "back": "Compromising the coronary ostia during root work starves the whole heart. The phrenic nerves alongside the pericardium can be injured by dissection, cold, or mammary harvest, paralyzing a hemidiaphragm and impairing breathing.",
+    "id": 189
+  },
+  {
+    "chapter": 12,
+    "front": "What is cardiac tamponade after surgery and how is it treated?",
+    "back": "Blood accumulating in the pericardium, often from a clotted drain, compresses the heart. It presents as falling blood pressure with rising filling pressures and a dropping drain output, and it demands immediate reopening of the chest.",
+    "id": 190
+  },
+  {
+    "chapter": 12,
+    "front": "What is TAVR and how has its use expanded?",
+    "back": "Transcatheter aortic valve replacement delivers a stent-mounted bioprosthetic valve through a femoral catheter without stopping the heart. First proven in high-risk patients, it has extended to intermediate and low-risk patients.",
+    "id": 191
+  },
+  {
+    "chapter": 12,
+    "front": "What is sternal wound infection and who is at higher risk?",
+    "back": "Infection of the divided breastbone can extend into the mediastinum, a mediastinitis with high mortality needing debridement, antibiotics, and sometimes muscle flaps. Diabetic patients and those with both mammary arteries harvested are at higher risk.",
+    "id": 192
+  },
+  {
+    "chapter": 13,
+    "front": "What region and structures does general thoracic surgery treat?",
+    "back": "The chest apart from the heart, meaning the lungs, pleura, mediastinum, chest wall, and diaphragm. It shares a training root with cardiac surgery but has diverged into a separate career.",
+    "id": 193
+  },
+  {
+    "chapter": 13,
+    "front": "What dominates the workload of the modern thoracic surgeon?",
+    "back": "Oncology, above all lung cancer. The evaluation, staging, and resection of lung tumors is the center of gravity around which the rest of the specialty is arranged.",
+    "id": 194
+  },
+  {
+    "chapter": 13,
+    "front": "What is single-lung ventilation and why is it foundational to thoracic surgery?",
+    "back": "Delivered through a double lumen tube, it collapses the operative lung while the other lung sustains the patient. It lets the surgeon work in a quiet, deflated field beside a beating heart.",
+    "id": 195
+  },
+  {
+    "chapter": 13,
+    "front": "What two questions decide whether to operate on a lung cancer?",
+    "back": "Whether the tumor is anatomically resectable, which is a question of stage, and whether the patient is physiologically operable, which is a question of pulmonary reserve.",
+    "id": 196
+  },
+  {
+    "chapter": 13,
+    "front": "What is the signature operation and oncologic gold standard for resectable lung cancer?",
+    "back": "Anatomic lobectomy, which removes an entire lobe by individually dividing its pulmonary artery, veins, and lobar bronchus along with the draining lymph nodes.",
+    "id": 197
+  },
+  {
+    "chapter": 13,
+    "front": "When is pneumonectomy used, and what is preferred over it when possible?",
+    "back": "Pneumonectomy removes an entire lung and is reserved for central tumors involving the main bronchus or pulmonary artery origin. A lung-sparing sleeve resection is preferred whenever it can clear the tumor.",
+    "id": 198
+  },
+  {
+    "chapter": 13,
+    "front": "Why is tissue diagnosis a governing principle before mediastinal surgery?",
+    "back": "Many anterior mediastinal masses are lymphoma or germ cell tumors, which are treated medically rather than resected. A thymoma or neurogenic tumor, by contrast, is removed surgically.",
+    "id": 199
+  },
+  {
+    "chapter": 13,
+    "front": "Why is thymectomy offered in myasthenia gravis?",
+    "back": "Removal of the thymus can improve the disease even without a tumor, because the goal is to remove all thymic tissue that drives the autoimmune process.",
+    "id": 200
+  },
+  {
+    "chapter": 13,
+    "front": "Why is the pulmonary artery the most dangerous structure in a lobectomy?",
+    "back": "Its wall is thin and friable, so a tear retracts and bleeds torrentially and holds a suture poorly. It is a leading cause of conversion to open surgery and catastrophic hemorrhage.",
+    "id": 201
+  },
+  {
+    "chapter": 13,
+    "front": "Where is the left recurrent laryngeal nerve at hazard, and what does injury cause?",
+    "back": "It loops under the aortic arch through the aortopulmonary window, where nodes are sampled for a left upper lobe cancer. Injury paralyzes a vocal cord, causing hoarseness and a weak cough.",
+    "id": 202
+  },
+  {
+    "chapter": 13,
+    "front": "What injury produces a chylothorax, and why does it matter?",
+    "back": "Injury to the thoracic duct, the great lymphatic channel in the posterior mediastinum. It leaks milky lymph that can drain liters a day and starve the patient of fat and lymphocytes.",
+    "id": 203
+  },
+  {
+    "chapter": 13,
+    "front": "What is the characteristic complication of lung surgery, and how is it managed?",
+    "back": "The air leak, escape of air from cut lung into the pleural space. Every resection ends with a chest tube; a leak beyond five to seven days is the top reason for prolonged stay.",
+    "id": 204
+  },
+  {
+    "chapter": 13,
+    "front": "What is a bronchopleural fistula and when is it most feared?",
+    "back": "A breakdown of the closed bronchial stump that opens the airway into the pleural space. It is most threatening after pneumonectomy, presenting with productive cough and air leak, and carries high mortality.",
+    "id": 205
+  },
+  {
+    "chapter": 13,
+    "front": "What is postpneumonectomy pulmonary edema?",
+    "back": "A distinct, dreaded acute lung injury of the single remaining lung after pneumonectomy. It carries a grim prognosis and drives the careful fluid restriction of these patients.",
+    "id": 206
+  },
+  {
+    "chapter": 13,
+    "front": "How is the mediastinum staged with minimally invasive tools?",
+    "back": "Endobronchial ultrasound samples mediastinal and hilar nodes through the airway wall without an incision, largely displacing mediastinoscopy. Combined with esophageal ultrasound it reaches nearly every node station that matters.",
+    "id": 207
+  },
+  {
+    "chapter": 13,
+    "front": "How has evidence changed the resection of small peripheral lung cancers?",
+    "back": "Recent randomized trials showed sublobar segmentectomy is noninferior to lobectomy for selected peripheral cancers two centimeters or less, preserving more lung, a shift in a standard that stood for decades.",
+    "id": 208
+  },
+  {
+    "chapter": 14,
+    "front": "What does vascular surgery treat, and what distinguishes it from neighboring fields?",
+    "back": "The arteries, veins, and lymphatics outside the heart and brain. It is distinguished by owning the vessel itself as an organ, the conduit whose blockage, dilation, or rupture threatens the tissue it supplies.",
+    "id": 209
+  },
+  {
+    "chapter": 14,
+    "front": "What single technological shift transformed vascular surgery?",
+    "back": "The endovascular revolution, which remade many signature diseases into problems treated from inside the vessel through a groin puncture using catheters, wires, balloons, and stent grafts under live imaging.",
+    "id": 210
+  },
+  {
+    "chapter": 14,
+    "front": "Why are vascular surgery patients among the sickest in any surgical clinic?",
+    "back": "Because atherosclerosis is systemic, so a patient with a blocked leg often has coronary, carotid, and diabetic kidney disease at once. Medical risk reduction is as much a part of the work as any operation.",
+    "id": 211
+  },
+  {
+    "chapter": 14,
+    "front": "What are the repair thresholds for an asymptomatic infrarenal abdominal aortic aneurysm?",
+    "back": "About 5.5 centimeters in men and slightly smaller in women, or growth beyond roughly half a centimeter in six months, or new symptoms such as back or abdominal pain.",
+    "id": 212
+  },
+  {
+    "chapter": 14,
+    "front": "How is an uncomplicated type B aortic dissection managed?",
+    "back": "Medically with aggressive blood pressure control. A stent graft is deployed only if the dissection is complicated by rupture, malperfusion of an organ or limb, or refractory pain.",
+    "id": 213
+  },
+  {
+    "chapter": 14,
+    "front": "How does peripheral arterial disease range in severity?",
+    "back": "From intermittent claudication, cramping calf or thigh pain on walking relieved by rest, to critical limb ischemia with rest pain, tissue loss, and gangrene that threatens the limb.",
+    "id": 214
+  },
+  {
+    "chapter": 14,
+    "front": "How do open aortic repair and EVAR compare?",
+    "back": "Open repair is durable and final but a large physiologic insult. EVAR excludes the aneurysm from inside with a smaller insult and faster recovery, at the cost of lifelong surveillance and more reinterventions.",
+    "id": 215
+  },
+  {
+    "chapter": 14,
+    "front": "What are the two options for carotid stenosis, and how is the choice made?",
+    "back": "Carotid endarterectomy, which peels the plaque from the opened artery, versus carotid artery stenting with a downstream filter. The choice turns on the patient's anatomy, age, and surgical risk.",
+    "id": 216
+  },
+  {
+    "chapter": 14,
+    "front": "What is the best conduit for a lower extremity bypass, and why?",
+    "back": "The patient's own great saphenous vein, reversed or with valves cut, because a vein graft resists infection and stays open longer than any synthetic material like Dacron or PTFE.",
+    "id": 217
+  },
+  {
+    "chapter": 14,
+    "front": "How is dialysis access created?",
+    "back": "By joining an artery to a vein in the arm to build an arteriovenous fistula that arterializes and enlarges the vein, or by interposing a prosthetic graft when veins are inadequate.",
+    "id": 218
+  },
+  {
+    "chapter": 14,
+    "front": "Which three cranial nerves are at risk during carotid endarterectomy?",
+    "back": "The hypoglossal nerve, whose injury deviates the tongue; the vagus and its recurrent laryngeal branch, whose injury causes hoarseness; and the marginal mandibular branch of the facial nerve, which droops the mouth corner.",
+    "id": 219
+  },
+  {
+    "chapter": 14,
+    "front": "Why can thoracoabdominal aneurysm repair cause paraplegia?",
+    "back": "The spinal cord is fed by segmental arteries from the aorta, including the artery of Adamkiewicz. Clamping or covering these can starve the cord, causing paraplegia.",
+    "id": 220
+  },
+  {
+    "chapter": 14,
+    "front": "How do surgeons protect the spinal cord during thoracoabdominal aortic work?",
+    "back": "With cerebrospinal fluid drainage to lower pressure around the cord, maintenance of a high mean arterial pressure to drive collateral flow, and preservation or reimplantation of critical segmental arteries.",
+    "id": 221
+  },
+  {
+    "chapter": 14,
+    "front": "What is an endoleak and why does it matter?",
+    "back": "Persistent blood flow into the aneurysm sac despite the stent graft, meaning the aneurysm stays pressurized and can still grow and rupture. It is why every EVAR patient needs lifelong imaging surveillance.",
+    "id": 222
+  },
+  {
+    "chapter": 14,
+    "front": "What is compartment syndrome after leg revascularization, and how is it treated?",
+    "back": "Dangerous swelling of muscle within its fascial compartment once blood flow is restored to a starved limb. It is relieved by fasciotomy when it develops.",
+    "id": 223
+  },
+  {
+    "chapter": 14,
+    "front": "How do fenestrated and branched endografts extend endovascular repair?",
+    "back": "They carry custom holes and side branches that align with the renal, mesenteric, and other arteries, so a graft can seal across a complex juxtarenal or thoracoabdominal aneurysm while preserving organ flow.",
+    "id": 224
+  },
+  {
+    "chapter": 15,
+    "front": "What is the central, defining problem of transplant surgery?",
+    "back": "The central problem is immunological, not mechanical. The operation to connect the graft is finite, but persuading the recipient's immune system to tolerate foreign tissue is the harder, lifelong task.",
+    "id": 225
+  },
+  {
+    "chapter": 15,
+    "front": "What are the Milan criteria for liver transplantation in hepatocellular carcinoma?",
+    "back": "A single tumor up to five centimeters, or up to three tumors each up to three centimeters, without vascular invasion or spread. Within these limits, transplantation offers excellent results.",
+    "id": 226
+  },
+  {
+    "chapter": 15,
+    "front": "Where is a kidney graft placed, and how is urinary continuity restored?",
+    "back": "The graft is implanted heterotopically in the iliac fossa, with vessels joined to the external iliac artery and vein. Urinary continuity is restored by ureteroneocystostomy, implanting the donor ureter into the bladder.",
+    "id": 227
+  },
+  {
+    "chapter": 15,
+    "front": "Which four anastomoses are rebuilt in sequence during orthotopic liver transplantation?",
+    "back": "The vena cava, the portal vein, the hepatic artery, and finally the bile duct. The diseased liver is removed and the graft placed in its native anatomic bed.",
+    "id": 228
+  },
+  {
+    "chapter": 15,
+    "front": "Why is hepatic artery thrombosis the graft-threatening emergency of liver transplantation?",
+    "back": "The transplanted bile ducts depend entirely on the hepatic artery for their only blood supply. Thrombosis causes ischemic destruction of the biliary tree and fulminant graft failure, often forcing urgent retransplantation.",
+    "id": 229
+  },
+  {
+    "chapter": 15,
+    "front": "Why is the ureteral anastomosis a characteristic weak point in kidney transplantation?",
+    "back": "The transplanted ureter depends entirely on tenuous blood supply carried down from the renal artery, with no collateral source. Poor perfusion causes leaks early or strictures later.",
+    "id": 230
+  },
+  {
+    "chapter": 15,
+    "front": "What is the piggyback technique in liver transplantation?",
+    "back": "It preserves the recipient's vena cava and sews the graft onto it, avoiding total interruption of caval flow. This contrasts with the classic technique, which removes a segment of recipient cava.",
+    "id": 231
+  },
+  {
+    "chapter": 15,
+    "front": "How do split liver and living donor liver transplantation address organ scarcity?",
+    "back": "Split liver divides one donor organ along its segmental anatomy to serve two recipients, often an adult and a child. Living donor transplant removes a lobe or segments, and both livers regenerate toward normal size.",
+    "id": 232
+  },
+  {
+    "chapter": 15,
+    "front": "What is islet transplantation, and how does it differ from whole pancreas transplant?",
+    "back": "Only the insulin-producing islets are isolated from the donor pancreas and infused into the recipient's portal vein to lodge in the liver. It is less invasive but still limited by islet yield and durability.",
+    "id": 233
+  },
+  {
+    "chapter": 15,
+    "front": "Why is the airway anastomosis the vulnerable point in lung transplantation?",
+    "back": "The transplanted bronchus initially lacks its own blood supply, making the airway anastomosis the vulnerable point. Lung transplants are performed as single or bilateral sequential grafts.",
+    "id": 234
+  },
+  {
+    "chapter": 15,
+    "front": "What are the four forms of graft rejection?",
+    "back": "Hyperacute, from preformed antibodies within minutes; acute cellular, from T lymphocytes over weeks to months; antibody-mediated, from donor-specific antibodies; and chronic, a slow fibrotic strangulation over years with no reliable treatment.",
+    "id": 235
+  },
+  {
+    "chapter": 15,
+    "front": "What is post-transplant lymphoproliferative disorder, and how is it often first managed?",
+    "back": "It is an Epstein-Barr virus-driven lymphoid proliferation that can behave like lymphoma, arising under heavy immunosuppression. Reducing immunosuppression can restore immune surveillance and sometimes causes it to regress.",
+    "id": 236
+  },
+  {
+    "chapter": 15,
+    "front": "What is the typical maintenance immunosuppression regimen after transplantation?",
+    "back": "A calcineurin inhibitor such as tacrolimus, combined with an antimetabolite such as mycophenolate, and often a low-dose steroid. Its consequences include opportunistic infection and elevated malignancy risk.",
+    "id": 237
+  },
+  {
+    "chapter": 15,
+    "front": "How do donation after brain death and donation after circulatory death differ?",
+    "back": "In brain death the donor is declared dead by neurologic criteria while the heart still beats, and organs are recovered with circulation intact. In circulatory death, death follows cardiac arrest and organs must be recovered against the clock of warm ischemia.",
+    "id": 238
+  },
+  {
+    "chapter": 15,
+    "front": "How does normothermic machine perfusion expand the donor pool?",
+    "back": "It pumps warm oxygenated blood through an organ outside the body to keep it alive, assess whether a marginal organ will work, and even improve organs once judged untransplantable. It is replacing static cold storage on ice.",
+    "id": 239
+  },
+  {
+    "chapter": 15,
+    "front": "What was significant about the first successful organ transplant in 1954?",
+    "back": "On December 23, 1954, Joseph Murray's team transplanted a kidney between identical twins Ronald and Richard Herrick in Boston. It succeeded by sidestepping rejection, since the genetically identical twin had no foreign antigens to attack.",
+    "id": 240
+  },
+  {
+    "chapter": 16,
+    "front": "What is the scope of orthopedic surgery?",
+    "back": "It is the discipline of the musculoskeletal system: bones, joints, ligaments, tendons, muscles, and the peripheral nerves that serve them. Its governing idea is that this system is a load-bearing mechanical structure whose repair is biomechanics as much as biology.",
+    "id": 241
+  },
+  {
+    "chapter": 16,
+    "front": "What are the great problems orthopedic surgery addresses?",
+    "back": "Trauma (fractures and dislocations), joint disease (above all osteoarthritis), soft tissue injury, deformity both congenital and acquired, and the tumors and infections of bone and joint.",
+    "id": 242
+  },
+  {
+    "chapter": 16,
+    "front": "When does a fracture require operation rather than a cast?",
+    "back": "When it cannot be reduced or held closed, involves a joint surface needing anatomic restoration, is displaced or angulated past what function tolerates, is open to the air, or threatens the limb through vascular compromise or compartment syndrome.",
+    "id": 243
+  },
+  {
+    "chapter": 16,
+    "front": "What are the two sequential ideas at the core of fracture management?",
+    "back": "First reduction, restoring the fragments to proper alignment, then fixation or immobilization, holding that alignment while the bone heals. Reduction may be closed or open, and holding may be external or internal.",
+    "id": 244
+  },
+  {
+    "chapter": 16,
+    "front": "What are the four AO principles of fracture care?",
+    "back": "Anatomic reduction of the fragments especially at joint surfaces, stable fixation appropriate to the injury, preservation of the blood supply to bone and soft tissue, and early active motion of the limb and patient.",
+    "id": 245
+  },
+  {
+    "chapter": 16,
+    "front": "What is ORIF, and how do plates and screws work?",
+    "back": "Open reduction and internal fixation exposes the fracture and holds reassembled fragments with plates and screws. A screw across the fracture compresses fragments; a plate can bridge rigidly or, with locking screws, act as an internal fixator that spares blood supply.",
+    "id": 246
+  },
+  {
+    "chapter": 16,
+    "front": "What is intramedullary nailing and when is it used?",
+    "back": "A metal rod is threaded down the hollow marrow canal of a long bone such as the femur or tibia, so the nail shares load along the central axis. It suits shaft fractures, allows early weight bearing, and disturbs the fracture site little.",
+    "id": 247
+  },
+  {
+    "chapter": 16,
+    "front": "When is external fixation indispensable?",
+    "back": "For open fractures with contaminated wounds, for temporary stabilization of the unstable trauma patient, and in its ring form for gradual correction of deformity and lengthening of bone. Pins in bone are connected by external bars.",
+    "id": 248
+  },
+  {
+    "chapter": 16,
+    "front": "What is joint arthroplasty?",
+    "back": "It replaces a destroyed articular surface with an artificial bearing of metal and polyethylene or ceramic that recreates joint geometry and restores painless motion, fixed to bone by cement or biologic ingrowth. It is one of surgery's most successful operations.",
+    "id": 249
+  },
+  {
+    "chapter": 16,
+    "front": "What is arthroscopy and what did it transform?",
+    "back": "It is inspection and repair of a joint through a fiberoptic camera and instruments passed through small portals. It transformed surgery of the knee and shoulder, allowing meniscal repair, ligament reconstruction, and rotator cuff repair without opening the joint widely.",
+    "id": 250
+  },
+  {
+    "chapter": 16,
+    "front": "How do primary and secondary bone healing differ?",
+    "back": "Secondary healing proceeds through a visible callus and tolerates a little motion, as with a cast or nail. Primary healing is direct remodeling under rigid, gap-free compression with no callus, sought by anatomic plate fixation of a joint surface.",
+    "id": 251
+  },
+  {
+    "chapter": 16,
+    "front": "How is acute compartment syndrome recognized and treated?",
+    "back": "Its hallmark is pain out of proportion to the injury and pain on passive stretch of the compartment muscles, and a distal pulse may persist. Treatment is urgent fasciotomy, done on suspicion because waiting for certainty means waiting too long.",
+    "id": 252
+  },
+  {
+    "chapter": 16,
+    "front": "Why does the physis matter in pediatric fractures?",
+    "back": "The physis, or growth plate, is a cartilaginous zone near the bone ends that is both a plane of mechanical weakness where fractures preferentially occur and a structure whose injury can arrest growth and produce progressive deformity.",
+    "id": 253
+  },
+  {
+    "chapter": 16,
+    "front": "Name key neurovascular danger structures the orthopedic surgeon must protect.",
+    "back": "The radial nerve in the spiral groove of the humerus, the ulnar and median nerves at the elbow, the popliteal artery behind the knee, the peroneal nerve at the fibular neck, and the sciatic nerve behind the hip.",
+    "id": 254
+  },
+  {
+    "chapter": 16,
+    "front": "Why is periprosthetic joint infection so difficult to eradicate?",
+    "back": "Metal is a foreign body on which bacteria settle behind a protective biofilm, so the infection can defeat antibiotics until the hardware itself is removed, often requiring staged reconstruction.",
+    "id": 255
+  },
+  {
+    "chapter": 16,
+    "front": "What modern advances are reshaping orthopedic surgery?",
+    "back": "Computer navigation and surgical robotics for precise implant placement, patient-specific instrumentation and three-dimensional printing, biologic augmentation of healing with grafts and growth factors, and minimally invasive fixation that spares the soft tissue envelope.",
+    "id": 256
+  },
+  {
+    "chapter": 17,
+    "front": "What defines the specialty of adult reconstruction?",
+    "back": "It is the orthopedic subspecialty devoted to replacing and reconstructing joints destroyed by arthritis or other disease. It is defined by the shared problem of the end-stage joint and the shared solution of durable prosthetic arthroplasty.",
+    "id": 257
+  },
+  {
+    "chapter": 17,
+    "front": "What is arthroplasty?",
+    "back": "Arthroplasty is the surgical rebuilding of a joint, most often by resurfacing or replacing its damaged articular surfaces with prosthetic components of metal, ceramic, and polyethylene. It is the defining act of adult reconstruction.",
+    "id": 258
+  },
+  {
+    "chapter": 17,
+    "front": "What is the dominant condition treated by joint replacement?",
+    "back": "Osteoarthritis, the age-related and mechanical degeneration of articular cartilage that leaves bone grinding on bone. It accounts for the great majority of hip and knee replacements performed worldwide.",
+    "id": 259
+  },
+  {
+    "chapter": 17,
+    "front": "Beyond osteoarthritis, what other arthritides bring patients to arthroplasty?",
+    "back": "Inflammatory arthritis such as rheumatoid disease, avascular necrosis in which bone blood supply dies and the joint surface collapses, and post-traumatic arthritis from an old intra-articular fracture that wears out early.",
+    "id": 260
+  },
+  {
+    "chapter": 17,
+    "front": "On what does the indication for joint replacement rest?",
+    "back": "It rests on the combination of end-stage structural damage with symptoms that have failed a genuine trial of nonoperative care. The decision is a judgment about suffering and function, not simply a reading of an x-ray.",
+    "id": 261
+  },
+  {
+    "chapter": 17,
+    "front": "What are the surgical approaches to total hip arthroplasty?",
+    "back": "The posterior approach offers wide exposure and is most widely used, the anterolateral or direct lateral sacrifices some abductor function for stability, and the direct anterior passes between muscle planes and can speed early recovery.",
+    "id": 262
+  },
+  {
+    "chapter": 17,
+    "front": "What are the surgeon's central technical concerns in total hip arthroplasty?",
+    "back": "Restoring the correct center of rotation of the hip, positioning the acetabular cup within a safe range of inclination and version to avoid dislocation, and matching leg length between the two sides.",
+    "id": 263
+  },
+  {
+    "chapter": 17,
+    "front": "What is unicompartmental knee arthroplasty and when is it used?",
+    "back": "It resurfaces only one damaged compartment, usually the medial, preserving the cruciate ligaments and healthy compartments and offering a more natural feeling knee. It requires stricter indications and risks later arthritis in the compartments left behind.",
+    "id": 264
+  },
+  {
+    "chapter": 17,
+    "front": "When is a reverse total shoulder arthroplasty indicated?",
+    "back": "When the rotator cuff is irreparably torn, as in cuff tear arthropathy. A ball is fixed to the glenoid and a socket to the humerus, shifting the center of rotation so the deltoid can elevate the arm in place of the missing cuff.",
+    "id": 265
+  },
+  {
+    "chapter": 17,
+    "front": "What are the two main bearing surface options in arthroplasty?",
+    "back": "Metal-on-polyethylene, using highly cross-linked polyethylene, is the workhorse. Ceramic heads reduce wear and are favored in younger patients, while metal-on-metal fell from favor after shedding metal ions and provoking tissue reactions.",
+    "id": 266
+  },
+  {
+    "chapter": 17,
+    "front": "What are the two methods of fixing an implant to bone?",
+    "back": "Cemented fixation grouts the component in place with polymethylmethacrylate for immediate fixation. Cementless or press-fit fixation relies on a porous surface into which living bone grows over weeks, now standard for most hips and many knees.",
+    "id": 267
+  },
+  {
+    "chapter": 17,
+    "front": "Which nerve is at greatest risk in the posterior approach to the hip, and how does injury present?",
+    "back": "The sciatic nerve, which runs just behind the posterior acetabular wall. Its peroneal division is more vulnerable, so injury from retraction or excessive limb lengthening presents first as a foot drop.",
+    "id": 268
+  },
+  {
+    "chapter": 17,
+    "front": "Which structures are endangered at the back of the knee during total knee arthroplasty?",
+    "back": "The peroneal nerve at the fibular neck, stretched when a valgus and flexion deformity is corrected, causing foot drop, and the popliteal artery just behind the posterior capsule, a rare but limb-threatening injury from a saw or retractor.",
+    "id": 269
+  },
+  {
+    "chapter": 17,
+    "front": "What is the most dreaded complication of arthroplasty and how is it definitively treated?",
+    "back": "Periprosthetic joint infection, in which bacteria shelter in a biofilm on the implant. Established chronic infection usually requires two-stage revision: implant removal, an antibiotic cement spacer, weeks of targeted antibiotics, then reimplantation.",
+    "id": 270
+  },
+  {
+    "chapter": 17,
+    "front": "What is the characteristic instability of the total hip and how is it first managed?",
+    "back": "Dislocation, most frequent early after surgery and historically highest with the posterior approach. It is managed first by closed reduction and, when it recurs, by revising component position or converting to a more stable design.",
+    "id": 271
+  },
+  {
+    "chapter": 17,
+    "front": "What modern precision technologies aim to improve component positioning in arthroplasty?",
+    "back": "Robotic-arm-assisted arthroplasty that constrains bone cuts to a plan, computer navigation that tracks instruments and bone in real time, and patient-specific instrumentation using custom cutting guides from the patient's own imaging.",
+    "id": 272
+  },
+  {
+    "chapter": 18,
+    "front": "How is the specialty of orthopedic trauma defined?",
+    "back": "It is defined not by a body region but by a mechanism and a moment: the transfer of energy that breaks bone and tears soft tissue, and the window of time in which that injury must be stabilized. The traumatologist ranges across the whole skeleton.",
+    "id": 273
+  },
+  {
+    "chapter": 18,
+    "front": "How do orthopedic traumatologists and trauma surgeons divide the multiply injured patient?",
+    "back": "The trauma surgeon owns the abdomen, chest, and physiology of shock, while the orthopedic traumatologist owns the skeleton and limbs. They negotiate the shared patient minute by minute, deciding together when a broken femur can be fixed.",
+    "id": 274
+  },
+  {
+    "chapter": 18,
+    "front": "What are the three broad groups of fractures in orthopedic trauma?",
+    "back": "Isolated long bone shaft fractures that displace and shorten, periarticular fractures near or into a joint that demand precise anatomic restoration, and pelvic ring and acetabular fractures that threaten life through hemorrhage and function through joint destruction.",
+    "id": 275
+  },
+  {
+    "chapter": 18,
+    "front": "When is operative fixation of a fracture indicated?",
+    "back": "When a fracture cannot be reduced or held by closed methods, when the joint surface is displaced, when the fracture is open, when there is vascular injury or compartment syndrome, or when fixation lets the patient recover function or survive.",
+    "id": 276
+  },
+  {
+    "chapter": 18,
+    "front": "What is intramedullary nailing and why is it the workhorse of the field?",
+    "back": "It fixes a long bone shaft fracture with a metal rod passed down the medullary canal, acting as a load-sharing internal splint. Introduced through small incisions away from the fracture, it preserves the blood supply and hematoma needed to heal.",
+    "id": 277
+  },
+  {
+    "chapter": 18,
+    "front": "What is the difference between absolute and relative stability?",
+    "back": "Absolute stability compresses fragments into rigid contact, used for joint surfaces, and the bone heals directly without visible callus. Relative stability holds alignment while permitting controlled motion, used for shafts, and the bone heals by bridging callus.",
+    "id": 278
+  },
+  {
+    "chapter": 18,
+    "front": "When is open reduction and internal fixation with plates and screws preferred over nailing?",
+    "back": "For fractures near and into the joints and for complex patterns a nail cannot control. The surgeon reconstructs the anatomy piece by piece and holds it with a contoured plate fixed by screws, using either compression or bridging.",
+    "id": 279
+  },
+  {
+    "chapter": 18,
+    "front": "What is external fixation and what is its main role?",
+    "back": "A frame of pins driven into bone away from the injury and connected outside the skin. It is the instrument of damage control orthopedics and the mainstay for severe open fractures, stabilizing without a large implant in a contaminated field.",
+    "id": 280
+  },
+  {
+    "chapter": 18,
+    "front": "Which nerve is at risk in humeral shaft fractures and what deficit results?",
+    "back": "The radial nerve, which winds around the back of the humeral shaft in the spiral groove. Its injury produces a wrist drop, which must be documented before and after any intervention.",
+    "id": 281
+  },
+  {
+    "chapter": 18,
+    "front": "Which vessel is imperiled by knee dislocation and distal femur fractures?",
+    "back": "The popliteal artery, tethered behind the knee. An apparently reduced knee can hide a torn or thrombosed artery, so it must be sought with pulses, ankle-brachial indices, and imaging or the leg may be lost.",
+    "id": 282
+  },
+  {
+    "chapter": 18,
+    "front": "What is acute compartment syndrome and how is it treated?",
+    "back": "Pressure inside a tight fascial compartment rises above capillary perfusion pressure, so muscle and nerve begin to die. The cardinal sign is pain out of proportion, worse on passive stretch, and treatment is emergency fasciotomy.",
+    "id": 283
+  },
+  {
+    "chapter": 18,
+    "front": "Why is a palpable pulse misleading in suspected compartment syndrome?",
+    "back": "Pulselessness is a late and ominous finding that appears well after the muscle is already at risk. The diagnosis is clinical, based on pain out of proportion and pain on passive stretch, and a palpable pulse does not exclude it.",
+    "id": 284
+  },
+  {
+    "chapter": 18,
+    "front": "How is an open fracture managed as a surgical emergency?",
+    "back": "With early intravenous antibiotics, tetanus prophylaxis, and thorough operative debridement of all devitalized tissue, followed by skeletal stabilization and staged soft tissue coverage. The wound is often left open and repeatedly cleaned.",
+    "id": 285
+  },
+  {
+    "chapter": 18,
+    "front": "How is the exsanguinating pelvic fracture controlled?",
+    "back": "By marrying mechanical and hemostatic control: a pelvic binder to close the ring and tamponade bleeding, resuscitation with blood products, and either angiographic embolization of arterial sources or preperitoneal packing when hemorrhage will not stop.",
+    "id": 286
+  },
+  {
+    "chapter": 18,
+    "front": "What distinguishes early total care from damage control orthopedics?",
+    "back": "Early total care definitively fixes all major fractures within the first day, suiting the stable patient. Damage control temporarily stabilizes fractures with external fixation while an unstable patient is resuscitated, delaying definitive surgery until physiology recovers.",
+    "id": 287
+  },
+  {
+    "chapter": 18,
+    "front": "What is fat embolism syndrome?",
+    "back": "A long bone fracture releases marrow fat and inflammatory mediators, producing a triad of respiratory distress, neurologic change, and a petechial rash a day or two after injury. It is managed supportively and made less likely by early fracture stabilization.",
+    "id": 288
+  },
+  {
+    "chapter": 19,
+    "front": "What is orthopedic sports medicine the specialty of, and how is it defined?",
+    "back": "It is the specialty of the soft tissues of joints, the ligaments, menisci, tendons, cartilage, and labra. It is defined by the arthroscope and by a philosophy measuring success as restored function and safe return to sport.",
+    "id": 289
+  },
+  {
+    "chapter": 19,
+    "front": "In which four joints does sports medicine mostly work?",
+    "back": "The knee is its heartland, the shoulder nearly as central, the hip a more recent addition through arthroscopy, and the ankle and elbow round out the territory.",
+    "id": 290
+  },
+  {
+    "chapter": 19,
+    "front": "What is arthroscopy?",
+    "back": "Arthroscopy is operating inside a joint through a rigid rod-lens camera and small instruments passed through millimeter-wide portals, watching a magnified image on a monitor rather than laying the joint open.",
+    "id": 291
+  },
+  {
+    "chapter": 19,
+    "front": "How does a torn anterior cruciate ligament classically present?",
+    "back": "It follows a noncontact pivot or landing, often felt as a pop with immediate swelling from a hemarthrosis, and is confirmed by positive Lachman and pivot-shift tests and by MRI.",
+    "id": 292
+  },
+  {
+    "chapter": 19,
+    "front": "Why does a torn anterior cruciate ligament not heal on its own?",
+    "back": "Its ends retract and its intra-articular environment bathes the injury in synovial fluid, which prevents a clot from bridging the gap.",
+    "id": 293
+  },
+  {
+    "chapter": 19,
+    "front": "What are the two classic autograft choices for ACL reconstruction?",
+    "back": "A bone-patellar tendon-bone graft, prized for bone-to-bone healing in the tunnels, and the hamstring tendons, the gracilis and semitendinosus, bundled together.",
+    "id": 294
+  },
+  {
+    "chapter": 19,
+    "front": "What single factor most determines the success of ACL reconstruction?",
+    "back": "Tunnel placement. A graft placed even a few millimeters off the anatomic footprint becomes too tight or too loose through the arc of motion and will stretch or fail.",
+    "id": 295
+  },
+  {
+    "chapter": 19,
+    "front": "Why is meniscal repair now favored over meniscectomy?",
+    "back": "Removing meniscus accelerates arthritis by stripping the joint of its shock absorber, so surgeons repair whenever the tear can heal and remove only what cannot be saved.",
+    "id": 296
+  },
+  {
+    "chapter": 19,
+    "front": "What is the difference between the red zone and white zone of the meniscus?",
+    "back": "The red zone is the vascular peripheral outer third supplied by capsular capillaries and can heal. The white zone is the avascular inner two thirds fed only by diffusion and usually cannot heal.",
+    "id": 297
+  },
+  {
+    "chapter": 19,
+    "front": "How does a Bankart repair differ from a Latarjet procedure?",
+    "back": "A Bankart repair reattaches the labrum and capsule to the glenoid with suture anchors when there is no major bone loss. The Latarjet transfers the coracoid to replace lost glenoid bone and add a dynamic sling.",
+    "id": 298
+  },
+  {
+    "chapter": 19,
+    "front": "Which neurovascular structures are at risk behind and lateral to the knee during arthroscopy?",
+    "back": "The popliteal artery and vein lie just behind the thin posterior capsule, and the common peroneal nerve wraps the fibular neck laterally, its injury causing foot drop.",
+    "id": 299
+  },
+  {
+    "chapter": 19,
+    "front": "Which nerve runs about a finger's breadth below the glenoid rim and is endangered in anterior shoulder stabilization?",
+    "back": "The axillary nerve, which curls around the surgical neck of the humerus. Its injury weakens the deltoid and numbs the lateral shoulder.",
+    "id": 300
+  },
+  {
+    "chapter": 19,
+    "front": "Which nerve is at risk during the Latarjet transfer?",
+    "back": "The musculocutaneous nerve, which enters the coracobrachialis nearby, because the transfer reroutes the conjoined tendon past it.",
+    "id": 301
+  },
+  {
+    "chapter": 19,
+    "front": "What are the characteristic complications of sports medicine surgery?",
+    "back": "Graft failure and re-tear, stiffness and arthrofibrosis, infection including the septic joint after reconstruction, and recurrent instability, especially when bone loss was underestimated.",
+    "id": 302
+  },
+  {
+    "chapter": 19,
+    "front": "On what does the modern return-to-sport decision rest?",
+    "back": "It is a formal, criterion-based judgment resting on restored strength, limb symmetry, hop testing, and psychological readiness, because returning too early risks re-tearing the graft or injuring the other knee.",
+    "id": 303
+  },
+  {
+    "chapter": 19,
+    "front": "What are the cartilage restoration options for focal defects?",
+    "back": "Microfracture that perforates bone to summon a marrow clot, osteochondral grafting that transplants plugs of cartilage and bone, and cell-based techniques that implant cultured chondrocytes.",
+    "id": 304
+  },
+  {
+    "chapter": 20,
+    "front": "What territory does hand and upper extremity surgery cover, and why is precision so critical?",
+    "back": "It covers the region from fingertips to shoulder where bone, tendon, nerve, vessel, and skin are packed together tightly. A millimeter of scar or a degree of malrotation that would be trivial elsewhere can cost a livelihood.",
+    "id": 305
+  },
+  {
+    "chapter": 20,
+    "front": "Through which parent disciplines is hand surgery trained?",
+    "back": "Through orthopedic surgery, plastic surgery, or general surgery, all converging on a common hand fellowship and a certificate of added qualification in surgery of the hand.",
+    "id": 306
+  },
+  {
+    "chapter": 20,
+    "front": "What is carpal tunnel syndrome and how does it present?",
+    "back": "It is entrapment of the median nerve beneath the transverse carpal ligament at the wrist, producing numbness and tingling in the thumb, index, and middle fingers, worse at night, and later thenar weakness and wasting.",
+    "id": 307
+  },
+  {
+    "chapter": 20,
+    "front": "What is cubital tunnel syndrome?",
+    "back": "It is entrapment of the ulnar nerve behind the medial epicondyle of the elbow, producing numbness of the small and ring fingers and, when advanced, clawing and intrinsic wasting of ulnar palsy.",
+    "id": 308
+  },
+  {
+    "chapter": 20,
+    "front": "When do compressive neuropathies cross into a surgical indication?",
+    "back": "When symptoms are constant, when weakness or muscle wasting appears, or when nerve conduction studies confirm significant compression, because a nerve left compressed too long will not fully recover once released.",
+    "id": 309
+  },
+  {
+    "chapter": 20,
+    "front": "What is the principle of carpal tunnel release?",
+    "back": "The transverse carpal ligament forming the roof of the tunnel is divided completely edge to edge to decompress the median nerve, while protecting the nerve and its recurrent motor branch to the thumb.",
+    "id": 310
+  },
+  {
+    "chapter": 20,
+    "front": "Why is flexor zone 2 called no man's land?",
+    "back": "Zone 2 is where the superficialis and profundus tendons run together through the pulleys, and repairs there were once so prone to adhesion and failure that some surgeons would not attempt them.",
+    "id": 311
+  },
+  {
+    "chapter": 20,
+    "front": "What modern principle transformed flexor tendon repair outcomes?",
+    "back": "A repair strong enough to move early, using multi-strand core sutures and a peripheral stitch with protected early motion, glides and stays free, while a weaker repair immobilized to protect it scars down and stiffens.",
+    "id": 312
+  },
+  {
+    "chapter": 20,
+    "front": "How is a displaced distal radius fracture commonly fixed?",
+    "back": "With a volar locking plate that holds the fragments from the palmar side and permits early wrist motion, since a stiff hand is often a worse outcome than a crooked one.",
+    "id": 313
+  },
+  {
+    "chapter": 20,
+    "front": "What are the steps of digital replantation?",
+    "back": "Fix the bone, repair the flexor and extensor tendons, then under the microscope suture the digital arteries and veins to restore flow, and finally coapt the digital nerves so sensation can return.",
+    "id": 314
+  },
+  {
+    "chapter": 20,
+    "front": "Which factors weigh for and against attempting replantation?",
+    "back": "In favor: a sharp amputation, the thumb, multiple digits, or any amputation in a child. Against: a single finger through zone 2 in an adult, crushed or avulsed parts, and long ischemic times.",
+    "id": 315
+  },
+  {
+    "chapter": 20,
+    "front": "Which structures run alongside each flexor tendon in the finger?",
+    "back": "A digital nerve and a digital artery, one pair on each side, hugging the tendon sheath, so a careless incision can divide the nerve supplying feeling to half the finger.",
+    "id": 316
+  },
+  {
+    "chapter": 20,
+    "front": "Which flexor pulleys are the most important, and what happens if they are lost?",
+    "back": "The A2 pulley over the proximal phalanx and the A4 over the middle phalanx. Losing them lets the tendon bowstring away from the bone, robbing the finger of power and arc.",
+    "id": 317
+  },
+  {
+    "chapter": 20,
+    "front": "What is the characteristic complication of hand surgery, and how is it fought?",
+    "back": "Stiffness from tendon adhesion and joint immobility. It is fought with expert hand therapy and constructs strong enough to allow protected early motion, since poor rehabilitation ruins even a beautiful repair.",
+    "id": 318
+  },
+  {
+    "chapter": 20,
+    "front": "What lasting problems commonly follow even a successful replantation?",
+    "back": "Cold intolerance, a persistent painful hypersensitivity to cold that can last for years, along with less than normal motion and sensation, plus the risk of anastomotic clot and complex regional pain syndrome.",
+    "id": 319
+  },
+  {
+    "chapter": 20,
+    "front": "What is WALANT and what advantage does it give?",
+    "back": "Wide-awake local anesthesia with no tourniquet uses local anesthetic with epinephrine to numb the field and control bleeding without sedation, letting the awake patient move the hand so the surgeon can test repair tension live.",
+    "id": 320
+  },
+  {
+    "chapter": 21,
+    "front": "Which two parent disciplines converge to practice spine surgery?",
+    "back": "Orthopedic surgery, which comes to the spine through bone, deformity, and instrumentation, and neurosurgery, which comes through the cord, roots, and dura. A fellowship-trained spine surgeon of either origin performs largely the same operations.",
+    "id": 321
+  },
+  {
+    "chapter": 21,
+    "front": "What dual nature of the spine organizes everything the specialty does?",
+    "back": "The spine is at once a mechanical load-bearing column that holds the trunk erect and a protective conduit for the spinal cord and cauda equina. Nearly every operative decision balances relieving neural pressure against preserving a stable, well aligned column.",
+    "id": 322
+  },
+  {
+    "chapter": 21,
+    "front": "What symptom pattern does a herniated disc pressing on a nerve root produce?",
+    "back": "Radiculopathy, meaning radiating pain, numbness, and weakness following the compressed root's distribution. This is sciatica down the leg in the lumbar spine or arm pain in the cervical spine.",
+    "id": 323
+  },
+  {
+    "chapter": 21,
+    "front": "What is neurogenic claudication and what causes it?",
+    "back": "Aching, heavy, weak legs that appear on walking or standing and are relieved by sitting or leaning forward. It results from spinal stenosis, the narrowing of the canal by thickened ligament, bulging disc, and enlarging facet joints.",
+    "id": 324
+  },
+  {
+    "chapter": 21,
+    "front": "When is fusion added to a decompression rather than performed alone?",
+    "back": "When the segment is unstable, deformed, or slipping, or must be widely opened to relieve stenosis. Decompression relieves pressure but does not stabilize, so fusion prevents mechanical failure the decompression would otherwise leave behind.",
+    "id": 325
+  },
+  {
+    "chapter": 21,
+    "front": "What is cauda equina syndrome and why is it a surgical emergency?",
+    "back": "A large central disc herniation or mass compresses the lumbar nerve roots, producing saddle anesthesia, bladder and bowel dysfunction, and bilateral leg weakness. It demands urgent decompression to prevent permanent loss of continence and function.",
+    "id": 326
+  },
+  {
+    "chapter": 21,
+    "front": "What is a microdiscectomy and what is its guiding principle?",
+    "back": "The signature operation for a herniated disc with radiculopathy, using microscope or loupe magnification to extract only the offending disc fragment. It preserves as much disc, bone, and joint as possible so the segment stays stable and needs no fusion.",
+    "id": 327
+  },
+  {
+    "chapter": 21,
+    "front": "What do the interbody fusion abbreviations ALIF, PLIF, TLIF, and LLIF/XLIF denote?",
+    "back": "The direction of approach to the disc space: ALIF from the front through the abdomen, PLIF and TLIF from behind through or around the canal, and LLIF or XLIF from the side through the psoas muscle.",
+    "id": 328
+  },
+  {
+    "chapter": 21,
+    "front": "What is ACDF and why is it a reliable cervical operation?",
+    "back": "Anterior cervical discectomy and fusion approaches the front of the neck, removes the disc and osteophytes compressing the cord or roots, and fills the space with a graft or cage secured by a plate. It decompresses and stabilizes in a single maneuver.",
+    "id": 329
+  },
+  {
+    "chapter": 21,
+    "front": "Why does a medial pedicle screw breach threaten the neural elements?",
+    "back": "The medial wall of the pedicle forms the lateral border of the spinal canal, so a screw breaching medially enters the canal where the traversing root and, at higher levels, the cord lie. This is the trajectory error most likely to cause neural injury.",
+    "id": 330
+  },
+  {
+    "chapter": 21,
+    "front": "What is a durotomy and what does it cause?",
+    "back": "An inadvertent tear in the dura, the tough membrane containing cerebrospinal fluid. It opens a cerebrospinal fluid leak that must be recognized and repaired, otherwise causing a persistent leak, headache, pseudomeningocele, or rarely meningitis.",
+    "id": 331
+  },
+  {
+    "chapter": 21,
+    "front": "Which structures are at risk in the anterior and lateral lumbar approaches?",
+    "back": "The anterior approach contacts the great vessels, the aorta, inferior vena cava, and iliac branches, which must be mobilized aside. The lateral transpsoas approach risks the lumbar plexus branches forming the femoral and genitofemoral nerves within the psoas.",
+    "id": 332
+  },
+  {
+    "chapter": 21,
+    "front": "What is adjacent segment disease and why does it occur?",
+    "back": "Accelerated degeneration of the mobile levels immediately above and below a fusion, which bear increased stress once their neighbor is rigid. Concern about it motivates motion-preserving alternatives such as cervical disc arthroplasty.",
+    "id": 333
+  },
+  {
+    "chapter": 21,
+    "front": "What is sagittal balance and why does it matter in deformity surgery?",
+    "back": "The alignment of the head over the pelvis in the side view, which determines whether a patient can stand and walk without pain. A technically solid fusion left in poor alignment produces a patient who is fused but bent forward and miserable.",
+    "id": 334
+  },
+  {
+    "chapter": 21,
+    "front": "What modern technologies have improved pedicle screw accuracy?",
+    "back": "Intraoperative navigation registers the patient's anatomy to a three dimensional image to show real time instrument trajectory, and robotic assistance positions a rigid guide along a preplanned path, reducing the medial breaches that threaten the cord and roots.",
+    "id": 335
+  },
+  {
+    "chapter": 22,
+    "front": "What territory does neurosurgery cover, and what does this chapter concentrate on?",
+    "back": "Neurosurgery covers the brain and its vascular supply, the spinal cord and column, and the peripheral nerves. Because spine has its own chapter, this chapter concentrates on the cranial and functional heart, the brain, cerebral vasculature, and deep modulated structures.",
+    "id": 336
+  },
+  {
+    "chapter": 22,
+    "front": "What is the principle of maximal safe resection and why does it govern neurosurgery?",
+    "back": "Removing as much of a lesion as can be taken without sacrificing the function of surrounding tissue. It governs the field because neural tissue does not regenerate, so tissue lost to a retractor or interrupted artery is generally lost for good.",
+    "id": 337
+  },
+  {
+    "chapter": 22,
+    "front": "What is the Monro-Kellie doctrine?",
+    "back": "The skull is a rigid box of fixed volume whose contents, brain, blood, and cerebrospinal fluid, must sum to a constant. Any new volume can only be accommodated by displacing something else, and once compensation is exhausted pressure rises steeply and the brain herniates.",
+    "id": 338
+  },
+  {
+    "chapter": 22,
+    "front": "How do gliomas, meningiomas, and metastases differ in behavior?",
+    "back": "Gliomas arise from glial cells and infiltrate, with glioblastoma extending beyond any visible margin. Meningiomas grow from the arachnoid coverings, are usually benign and circumscribed, and are often curable by removal. Metastases seed from other cancers and are frequently multiple.",
+    "id": 339
+  },
+  {
+    "chapter": 22,
+    "front": "How does a ruptured intracranial aneurysm present?",
+    "back": "With the sudden thunderclap headache of subarachnoid hemorrhage, a catastrophe with high early mortality. It demands prompt securing of the aneurysm to prevent the devastating rebleed.",
+    "id": 340
+  },
+  {
+    "chapter": 22,
+    "front": "What distinguishes an extradural from a subdural hematoma?",
+    "back": "The extradural hematoma collects between skull and dura from a torn meningeal artery. The subdural hematoma pools beneath the dura from ruptured bridging veins.",
+    "id": 341
+  },
+  {
+    "chapter": 22,
+    "front": "What is an awake craniotomy and why is it performed?",
+    "back": "The patient is roused during resection so the surgeon can stimulate exposed cortex and map the borders of speech and motor function. It is used near eloquent cortex to stop short of tissue whose removal would cause a permanent deficit.",
+    "id": 342
+  },
+  {
+    "chapter": 22,
+    "front": "How do aneurysm clipping and coiling differ?",
+    "back": "Clipping is open surgery placing a titanium clip across the aneurysm neck while preserving the parent artery. Coiling reaches the sac from within the arterial tree via a microcatheter from the groin and packs it with platinum coils until it thromboses.",
+    "id": 343
+  },
+  {
+    "chapter": 22,
+    "front": "What did the International Subarachnoid Aneurysm Trial establish?",
+    "back": "That coiling produced better early outcomes for suitable ruptured aneurysms. This finding drove the shift toward endovascular coiling as the first choice for many aneurysms.",
+    "id": 344
+  },
+  {
+    "chapter": 22,
+    "front": "How is hydrocephalus treated surgically?",
+    "back": "Most commonly by a ventriculoperitoneal shunt, a valved catheter carrying cerebrospinal fluid from the ventricles to the abdomen where it is absorbed. In selected patients endoscopic third ventriculostomy creates a new internal drainage pathway without hardware.",
+    "id": 345
+  },
+  {
+    "chapter": 22,
+    "front": "What is eloquent cortex, and which regions does it include?",
+    "back": "The regions whose damage produces obvious disabling deficits: the precentral gyrus of movement, the postcentral gyrus of sensation, Broca area for speech production, Wernicke area for comprehension, and the primary visual cortex at the occipital pole.",
+    "id": 346
+  },
+  {
+    "chapter": 22,
+    "front": "Why are the deep perforating arteries of the circle of Willis so dangerous?",
+    "back": "They are tiny end vessels supplying the internal capsule, thalamus, and brainstem, and they carry no collateral supply. Occluding a single perforator during aneurysm dissection can cause a dense stroke out of proportion to the vessel's caliber.",
+    "id": 347
+  },
+  {
+    "chapter": 22,
+    "front": "What is cerebral vasospasm and when does it appear?",
+    "back": "A treacherous complication after subarachnoid hemorrhage in which irritated arteries constrict and cause delayed ischemic stroke, appearing several days after the bleed. It is managed with nimodipine, blood pressure and volume support, and sometimes endovascular rescue.",
+    "id": 348
+  },
+  {
+    "chapter": 22,
+    "front": "How does deep brain stimulation work and what does it treat?",
+    "back": "Fine electrodes are placed with millimeter precision into deep nuclei such as the subthalamic nucleus or globus pallidus and connected to a pulse generator. It modulates misfiring circuits of Parkinson disease, essential tremor, and dystonia without destroying tissue.",
+    "id": 349
+  },
+  {
+    "chapter": 22,
+    "front": "What is mechanical thrombectomy and why is it significant?",
+    "back": "An endovascular procedure that threads catheters into the brain and physically retrieves the clot causing an acute ischemic stroke. It can reverse a major stroke and is called one of the most consequential advances in acute neurology.",
+    "id": 350
+  },
+  {
+    "chapter": 23,
+    "front": "What anatomic territory does otolaryngology and head and neck surgery own?",
+    "back": "The ear from auricle to cochlea, the nose and paranasal sinuses, the mouth, pharynx, larynx, and upper trachea, the salivary glands, and the soft tissues and lymph node compartments of the neck.",
+    "id": 351
+  },
+  {
+    "chapter": 23,
+    "front": "Why is otolaryngology considered as much a clinic specialty as an operative one?",
+    "back": "Its practitioners treat their territory both medically, with antibiotics, steroids, allergy management, and hearing aids, and surgically, which distinguishes it from purely operative specialties.",
+    "id": 352
+  },
+  {
+    "chapter": 23,
+    "front": "What is a cholesteatoma and why does it require surgery?",
+    "back": "A cholesteatoma is a destructive skin cyst of the middle ear that erodes bone and threatens the facial nerve and inner ear. It will not resolve on its own and grows relentlessly, so its presence is an indication for surgery.",
+    "id": 353
+  },
+  {
+    "chapter": 23,
+    "front": "What is the leading indication for sinus surgery?",
+    "back": "Chronic rhinosinusitis, inflammation of the nasal and sinus lining persisting for months despite maximal medical therapy with topical steroids, saline, and treatment of allergy and infection.",
+    "id": 354
+  },
+  {
+    "chapter": 23,
+    "front": "What does functional endoscopic sinus surgery accomplish, and what does functional mean?",
+    "back": "Working through the nostrils with rigid endoscopes and no external incisions, it opens the natural sinus drainage pathways and removes disease. Functional means it restores ventilation and mucociliary clearance rather than stripping the sinus lining.",
+    "id": 355
+  },
+  {
+    "chapter": 23,
+    "front": "How does cochlear implantation restore hearing?",
+    "back": "It bypasses the damaged sensory cells by threading an electrode array into the cochlea and stimulating the auditory nerve directly with electrical signals decoded from sound by an external processor.",
+    "id": 356
+  },
+  {
+    "chapter": 23,
+    "front": "What is a tracheostomy and why is it the specialty's fundamental airway operation?",
+    "back": "It creates a surgical opening into the trachea below the larynx, bypassing an obstructed or unusable upper airway and providing a secure long-term airway for ventilated and critically ill patients.",
+    "id": 357
+  },
+  {
+    "chapter": 23,
+    "front": "What does a total laryngectomy involve?",
+    "back": "It removes the entire voice box for advanced laryngeal cancer, permanently separating the airway from the food passage and leaving the patient breathing through a stoma in the neck.",
+    "id": 358
+  },
+  {
+    "chapter": 23,
+    "front": "How is a neck dissection classified, and what determines the class?",
+    "back": "It is classified as radical, modified radical, or selective according to how many non-lymphatic structures, the internal jugular vein, sternocleidomastoid muscle, and spinal accessory nerve, are preserved.",
+    "id": 359
+  },
+  {
+    "chapter": 23,
+    "front": "Why is the facial nerve the central danger structure of the specialty?",
+    "back": "It runs through the temporal bone in ear surgery and through the parotid gland in parotid surgery. Dividing it leaves the face paralyzed on that side, unable to close the eye or move the mouth.",
+    "id": 360
+  },
+  {
+    "chapter": 23,
+    "front": "Which nerve is the danger point of thyroid surgery, and what does injury cause?",
+    "back": "The recurrent laryngeal nerve, running in the tracheoesophageal groove. Injury leaves the vocal cord paralyzed and the voice breathy, and bilateral injury can obstruct the airway.",
+    "id": 361
+  },
+  {
+    "chapter": 23,
+    "front": "What is a chyle leak and how is it managed?",
+    "back": "A chyle leak follows tearing of the thoracic duct on the left lower neck during dissection. It presents as milky drainage and is managed with dietary fat restriction, drainage, and sometimes reoperation.",
+    "id": 362
+  },
+  {
+    "chapter": 23,
+    "front": "When does post-tonsillectomy hemorrhage classically occur, and why is it dangerous?",
+    "back": "It can occur up to two weeks after surgery when the healing eschar separates. It is dangerous because blood in the shared airway threatens breathing as well as circulation, and it can be fatal in a child.",
+    "id": 363
+  },
+  {
+    "chapter": 23,
+    "front": "What is transoral robotic surgery and what advantage does it bring?",
+    "back": "It uses a robotic platform to reach tonsil and tongue base tumors through the open mouth. It removes many oropharyngeal cancers, especially HPV-associated ones, without splitting the jaw or lip and with less loss of function.",
+    "id": 364
+  },
+  {
+    "chapter": 23,
+    "front": "What is sialendoscopy and what does it spare patients?",
+    "back": "Sialendoscopy threads a tiny endoscope into the salivary ducts to find and remove stones and open strictures, sparing many patients the removal of the gland.",
+    "id": 365
+  },
+  {
+    "chapter": 24,
+    "front": "What region and problems does oral and maxillofacial surgery treat?",
+    "back": "It treats diseases, injuries, and deformities of the mouth, jaws, and face, roughly from the brow to the base of the neck, moving between bone, tooth, and the soft tissues that clothe the facial skeleton.",
+    "id": 366
+  },
+  {
+    "chapter": 24,
+    "front": "What training path distinguishes oral and maxillofacial surgery from its neighbors?",
+    "back": "Dual training in both dentistry and medicine, so surgeons hold a dental degree and often a medical degree, giving them a command of the dentition and occlusion no purely medical training provides.",
+    "id": 367
+  },
+  {
+    "chapter": 24,
+    "front": "Why is dental occlusion the master reference of the specialty?",
+    "back": "The surgeon who repositions a jaw is ultimately trying to make teeth meet, and the surgeon who plates a fracture uses the patient's own bite as the map back to normal alignment.",
+    "id": 368
+  },
+  {
+    "chapter": 24,
+    "front": "Why are impacted third molars removed, and when?",
+    "back": "They fail to erupt and lodge against the second molar or bone, causing pain, pericoronitis, root resorption, or cyst formation. Removal is indicated when they cause symptoms or disease, and prophylactically for poorly positioned molars.",
+    "id": 369
+  },
+  {
+    "chapter": 24,
+    "front": "Where does the mandible characteristically fracture?",
+    "back": "At its weak points: the condylar neck, the angle where the impacted third molar sits, and the parasymphysis.",
+    "id": 370
+  },
+  {
+    "chapter": 24,
+    "front": "What is the governing idea of open reduction and internal fixation of facial fractures?",
+    "back": "Restoration of the facial buttresses, reassembling the thickened vertical and horizontal struts in correct three dimensions with titanium miniplates and screws, using the patient's own occlusion as the master reference.",
+    "id": 371
+  },
+  {
+    "chapter": 24,
+    "front": "What are the two workhorse osteotomies of orthognathic surgery?",
+    "back": "The sagittal split osteotomy of the mandible, which slides the tooth-bearing front segment forward or back, and the Le Fort I osteotomy of the maxilla, which frees the upper dental platform to be repositioned. Both are done inside the mouth.",
+    "id": 372
+  },
+  {
+    "chapter": 24,
+    "front": "How do dental implants anchor to the jaw?",
+    "back": "A titanium fixture is placed into the jawbone, where it fuses to living bone through osseointegration and later carries a crown. When bone is too thin, the ridge is grafted or the sinus floor lifted first.",
+    "id": 373
+  },
+  {
+    "chapter": 24,
+    "front": "How is a segmental mandibular defect after tumor resection reconstructed?",
+    "back": "With the vascularized fibula free flap, which transfers a length of fibula on its own artery and vein, reconnected to neck vessels under the microscope, so the bone arrives alive and can later receive implants.",
+    "id": 374
+  },
+  {
+    "chapter": 24,
+    "front": "What deficit follows inferior alveolar nerve injury, and where is the nerve at risk?",
+    "back": "It runs in a canal through the mandible and exits at the mental foramen to supply the lower lip and chin. Injury, common in third molar removal and sagittal split osteotomy, leaves the lip and chin numb, sometimes permanently.",
+    "id": 375
+  },
+  {
+    "chapter": 24,
+    "front": "Why is the lingual nerve especially vulnerable near the lower third molar?",
+    "back": "It runs just under the gum on the tongue side of the lower third molar, unprotected by bone, so a slip of the instrument can render half the tongue numb and rob it of taste.",
+    "id": 376
+  },
+  {
+    "chapter": 24,
+    "front": "Why can bilateral anterior mandibular fractures obstruct the airway?",
+    "back": "They detach the muscular attachments that hold the tongue forward, so in a supine or obtunded patient the tongue can fall backward and occlude the airway, making airway security the first priority.",
+    "id": 377
+  },
+  {
+    "chapter": 24,
+    "front": "What is the most feared functional complication of the specialty, and why does malocclusion matter?",
+    "back": "Sensory nerve injury numbing the lip, chin, or tongue heads the list. Malocclusion matters because a few millimeters of malposition, invisible elsewhere, produce a bite the patient feels with every meal.",
+    "id": 378
+  },
+  {
+    "chapter": 24,
+    "front": "What is virtual surgical planning in maxillofacial surgery?",
+    "back": "A CT scan is converted into a three-dimensional model on which the surgeon rehearses the operation, and the plan yields patient-specific cutting guides and pre-bent or custom-milled plates that direct the saw along planned lines.",
+    "id": 379
+  },
+  {
+    "chapter": 24,
+    "front": "What is distraction osteogenesis and what does it accomplish?",
+    "back": "Borrowed from limb lengthening, it gradually pulls apart a controlled fracture so new bone forms in the widening gap, letting the surgeon lengthen a small or deformed jaw over weeks where a graft would otherwise be needed.",
+    "id": 380
+  },
+  {
+    "chapter": 25,
+    "front": "What defines ophthalmic surgery as a specialty?",
+    "back": "It is the microsurgery of the eye and its adnexa, operating under a microscope on a structure about twenty-four millimeters across where tissue is irreplaceable and transparency must be preserved.",
+    "id": 381
+  },
+  {
+    "chapter": 25,
+    "front": "Why is cataract surgery central to global efforts against blindness?",
+    "back": "Cataract is the leading cause of reversible blindness worldwide, and a single short operation can restore functional sight, making it the most commonly performed operation in much of the world.",
+    "id": 382
+  },
+  {
+    "chapter": 25,
+    "front": "What is the indication for cataract surgery?",
+    "back": "The indication is functional, not anatomic. A cataract is removed when vision has fallen enough to interfere with daily life, not merely because a lens opacity exists.",
+    "id": 383
+  },
+  {
+    "chapter": 25,
+    "front": "Describe phacoemulsification cataract extraction.",
+    "back": "Through a two to three millimeter corneal incision, an ultrasonic probe fragments and aspirates the lens nucleus while preserving the capsular bag, into which a folded intraocular lens is injected.",
+    "id": 384
+  },
+  {
+    "chapter": 25,
+    "front": "What is the aim of glaucoma surgery?",
+    "back": "It lowers intraocular pressure by improving aqueous outflow to halt further optic nerve damage. It cannot restore sight already lost to the optic neuropathy.",
+    "id": 385
+  },
+  {
+    "chapter": 25,
+    "front": "How does trabeculectomy lower intraocular pressure?",
+    "back": "A partial-thickness scleral flap creates a guarded channel through which aqueous drains from inside the eye to a subconjunctival bleb, where it is absorbed.",
+    "id": 386
+  },
+  {
+    "chapter": 25,
+    "front": "What is pars plana vitrectomy and why is the pars plana used?",
+    "back": "Instruments enter through scleral ports at the pars plana to remove vitreous, relieve traction, and treat the retina. The pars plana is anterior to the retina and posterior to the lens, injuring neither.",
+    "id": 387
+  },
+  {
+    "chapter": 25,
+    "front": "How does modern corneal transplantation differ from traditional practice?",
+    "back": "Practice has moved from full-thickness penetrating keratoplasty toward lamellar techniques that replace only the diseased layer, whether front stroma or endothelium, which heal faster with less rejection risk.",
+    "id": 388
+  },
+  {
+    "chapter": 25,
+    "front": "How do recession and resection realign the eyes in strabismus surgery?",
+    "back": "Recession weakens a muscle by reattaching it farther back on the sclera, while resection strengthens a muscle by removing a segment and reattaching the shortened muscle.",
+    "id": 389
+  },
+  {
+    "chapter": 25,
+    "front": "What is the feared intraoperative danger of cataract surgery?",
+    "back": "Rupture of the posterior capsule, which can allow vitreous prolapse and dropped lens fragments, converting the case into a difficult one and risking later retinal detachment and infection.",
+    "id": 390
+  },
+  {
+    "chapter": 25,
+    "front": "Why is the pars plana chosen for scleral entry in vitreoretinal surgery?",
+    "back": "It is the one corridor into the vitreous cavity that lies anterior to the retina and posterior to the lens, so entering there injures neither structure.",
+    "id": 391
+  },
+  {
+    "chapter": 25,
+    "front": "What is endophthalmitis and how is it managed?",
+    "back": "It is infection inside the eye presenting days after surgery with pain, redness, falling vision, and hypopyon. It demands immediate intraocular fluid sampling and injection of intravitreal antibiotics.",
+    "id": 392
+  },
+  {
+    "chapter": 25,
+    "front": "What is cystoid macular edema?",
+    "back": "A collection of fluid in the central retina that blurs vision weeks after otherwise successful surgery. It is a common and usually treatable cause of disappointing recovery.",
+    "id": 393
+  },
+  {
+    "chapter": 25,
+    "front": "How has intravitreal drug therapy transformed retinal disease?",
+    "back": "Direct injection of agents that block vascular endothelial growth factor turned macular degeneration and diabetic macular edema from untreatable to controllable, becoming the most common ophthalmic procedure after cataract surgery.",
+    "id": 394
+  },
+  {
+    "chapter": 25,
+    "front": "What is optical coherence tomography used for in ophthalmology?",
+    "back": "It produces cross-sectional views of the retina and optic nerve at near-microscopic resolution without touching the eye, guiding diagnosis, surgical planning, and monitoring of intravitreal and glaucoma patients.",
+    "id": 395
+  },
+  {
+    "chapter": 26,
+    "front": "What is the scope of urology?",
+    "back": "It is the surgical discipline of the urinary tract in both sexes and the male reproductive system, spanning the kidneys, ureters, bladder, prostate, urethra, and male genitalia.",
+    "id": 396
+  },
+  {
+    "chapter": 26,
+    "front": "What character distinguishes urology from other surgical fields?",
+    "back": "It reaches its targets through natural orifices and small punctures rather than open incisions, having been an early adopter of endoscopy and a rapid, thorough adopter of robotics.",
+    "id": 397
+  },
+  {
+    "chapter": 26,
+    "front": "What are the three scaled forms of endoscopic stone surgery?",
+    "back": "Ureteroscopy with laser lithotripsy, percutaneous nephrolithotomy for large or staghorn stones, and extracorporeal shock wave lithotripsy, which breaks smaller stones without any incision or scope.",
+    "id": 398
+  },
+  {
+    "chapter": 26,
+    "front": "Which operation is the treatment of choice for a staghorn calculus?",
+    "back": "Percutaneous nephrolithotomy, which establishes a tract through the flank into the collecting system so larger instruments can fragment and extract stone that fills the renal collecting system.",
+    "id": 399
+  },
+  {
+    "chapter": 26,
+    "front": "What is TURP and what is its status among prostate operations?",
+    "back": "Transurethral resection of the prostate shaves the obstructing inner prostate in electrified chips while leaving the capsule intact. It remains the reference standard against which newer methods are measured.",
+    "id": 400
+  },
+  {
+    "chapter": 26,
+    "front": "What is HoLEP and what advantage does it offer?",
+    "back": "Holmium laser enucleation shells the entire obstructing adenoma off its capsule in whole lobes that are morcellated, managing even very large glands endoscopically with less bleeding.",
+    "id": 401
+  },
+  {
+    "chapter": 26,
+    "front": "When is partial nephrectomy preferred over radical nephrectomy?",
+    "back": "For a tumor amenable to sparing, partial nephrectomy removes only the tumor with a margin and reconstructs the kidney, preserving renal function, and is frequently performed robotically.",
+    "id": 402
+  },
+  {
+    "chapter": 26,
+    "front": "What defines the nerve sparing technique in radical prostatectomy?",
+    "back": "It carefully preserves the neurovascular bundles running alongside the prostate to protect urinary continence and erectile function, balanced against the need to clear the cancer.",
+    "id": 403
+  },
+  {
+    "chapter": 26,
+    "front": "What is urinary diversion after radical cystectomy?",
+    "back": "After the bladder is removed, urine is rerouted, either through an ileal conduit draining to a stoma or a neobladder fashioned from bowel and joined to the urethra.",
+    "id": 404
+  },
+  {
+    "chapter": 26,
+    "front": "Why are the ureters a principal danger in urologic and pelvic surgery?",
+    "back": "They run a long retroperitoneal and pelvic course near many structures, and a ureter cut, tied, or devascularized leads to urine leak or a stricture that obstructs the kidney.",
+    "id": 405
+  },
+  {
+    "chapter": 26,
+    "front": "Which structures neighboring the prostate define the hazards of prostatectomy?",
+    "back": "The neurovascular bundles governing erection, the external urethral sphincter governing continence, the rectum behind the gland, and the dorsal venous complex draped over its front.",
+    "id": 406
+  },
+  {
+    "chapter": 26,
+    "front": "What is the obturator reflex and why does it matter?",
+    "back": "During lateral wall bladder tumor resection, current can stimulate the obturator nerve, causing sudden violent leg adduction that can drive the resecting loop through the bladder wall.",
+    "id": 407
+  },
+  {
+    "chapter": 26,
+    "front": "What is TUR syndrome?",
+    "back": "Dilutional hyponatremia from absorbing large volumes of hypotonic irrigant through opened venous sinuses during a long resection, producing confusion, nausea, and in severe cases seizures.",
+    "id": 408
+  },
+  {
+    "chapter": 26,
+    "front": "Why does stone surgery carry a specific risk of sepsis?",
+    "back": "Instrumenting an obstructed and infected collecting system under pressure can drive bacteria into the bloodstream, so cultures, antibiotics, and prompt relief of infected obstruction are central to safe practice.",
+    "id": 409
+  },
+  {
+    "chapter": 26,
+    "front": "How have multiparametric MRI and PSMA PET advanced prostate cancer care?",
+    "back": "Multiparametric MRI guides targeted biopsy and distinguishes cancers needing treatment from those that do not, while PSMA PET sharpens detection of disease that has spread.",
+    "id": 410
+  },
+  {
+    "chapter": 27,
+    "front": "What region and organs define the scope of gynecologic surgery?",
+    "back": "It treats the nonpregnant female reproductive organs, from the vulva and vagina through the cervix and uterus to the fallopian tubes and ovaries, plus the supporting tissue and pelvic floor.",
+    "id": 411
+  },
+  {
+    "chapter": 27,
+    "front": "What are the three domains that make up gynecologic surgery?",
+    "back": "Benign disease, the reconstructive discipline of urogynecology, and gynecologic oncology, all united by shared pelvic anatomy and the ureter as their common danger structure.",
+    "id": 412
+  },
+  {
+    "chapter": 27,
+    "front": "What are the most common pelvic tumors in women, and what symptoms do they cause?",
+    "back": "Uterine fibroids, benign smooth muscle tumors called leiomyomas, cause heavy or prolonged menstrual bleeding, pelvic pressure, and sometimes infertility or recurrent pregnancy loss.",
+    "id": 413
+  },
+  {
+    "chapter": 27,
+    "front": "What is the signature operation of gynecologic surgery, and by what is its identity defined?",
+    "back": "Hysterectomy, removal of the uterus. Its identity lies in the routes used: abdominal, vaginal, laparoscopic, and robotic, and in the total versus subtotal distinction.",
+    "id": 414
+  },
+  {
+    "chapter": 27,
+    "front": "What distinguishes total from subtotal (supracervical) hysterectomy?",
+    "back": "Total hysterectomy removes the uterus and cervix together. Subtotal leaves the cervix in place, sparing dissection near the ureter and bladder but requiring continued cervical cancer screening.",
+    "id": 415
+  },
+  {
+    "chapter": 27,
+    "front": "What is myomectomy, and what is its technical challenge?",
+    "back": "Myomectomy removes fibroids while preserving the uterus. The challenge is shelling each fibroid from its pseudocapsule, repairing the wall in layers, and controlling bleeding from a vascular uterus.",
+    "id": 416
+  },
+  {
+    "chapter": 27,
+    "front": "Why is salpingectomy increasingly done during benign hysterectomy and sterilization?",
+    "back": "The distal fallopian tube is now understood to be the origin of many high-grade ovarian cancers, so removing it serves as a preventive measure.",
+    "id": 417
+  },
+  {
+    "chapter": 27,
+    "front": "What is the ureter's relationship to the uterine artery, and why does it matter?",
+    "back": "The ureter passes directly beneath the uterine artery, the water under the bridge relationship. This crossing sits close to where the artery is clamped during hysterectomy, making the ureter the most commonly injured structure.",
+    "id": 418
+  },
+  {
+    "chapter": 27,
+    "front": "How does the surgeon protect the ureter during hysterectomy?",
+    "back": "By identifying its course, tracing or dissecting it free in difficult cases, and keeping clamps and energy close to the uterus and away from the pelvic sidewall.",
+    "id": 419
+  },
+  {
+    "chapter": 27,
+    "front": "What surgical principle governs ovarian cancer operations and correlates with survival?",
+    "back": "Complete cytoreduction, or debulking, removes all visible tumor throughout the abdomen. Survival correlates directly with how completely the tumor is removed, alongside systematic staging.",
+    "id": 420
+  },
+  {
+    "chapter": 27,
+    "front": "What is vaginal cuff dehiscence, and how does it present?",
+    "back": "Separation of the sutured top of the vagina after hysterectomy, presenting weeks to months later, often after straining, and in severe form allowing bowel to prolapse through the cuff, an emergency.",
+    "id": 421
+  },
+  {
+    "chapter": 27,
+    "front": "What is radical hysterectomy, and how does it differ from a simple hysterectomy?",
+    "back": "Performed for cervical cancer, it removes the uterus with the parametrial tissue and upper vagina, a wider resection requiring unroofing and mobilizing the ureter along its pelvic course.",
+    "id": 422
+  },
+  {
+    "chapter": 27,
+    "front": "What is sentinel lymph node mapping, and where is it now standard?",
+    "back": "Injecting a tracer such as indocyanine green to identify the first node draining a tumor, so it can be removed without a full lymphadenectomy. It is now standard in endometrial cancer.",
+    "id": 423
+  },
+  {
+    "chapter": 27,
+    "front": "What did a landmark trial reveal about minimally invasive radical hysterectomy for cervical cancer?",
+    "back": "It produced worse survival than the open operation, returning open surgery to the standard for cervical cancer and showing that minimally invasive must be validated cancer by cancer.",
+    "id": 424
+  },
+  {
+    "chapter": 27,
+    "front": "What is radical trachelectomy, and whom does it serve?",
+    "back": "A fertility-sparing operation for early cervical cancer that removes the cervix while leaving the uterine body intact, preserving a young woman's possibility of childbearing.",
+    "id": 425
+  },
+  {
+    "chapter": 28,
+    "front": "What makes obstetric surgery unlike any other surgical field?",
+    "back": "It manages two patients at once, the mother and the fetus, whose interests usually align but sometimes diverge, often operating under time pressure on a highly vascular organ.",
+    "id": 426
+  },
+  {
+    "chapter": 28,
+    "front": "How does the gravid uterus at term differ from its nonpregnant state?",
+    "back": "It enlarges from a pelvic organ of a few ounces to an abdominal one weighing a kilogram, holding a fetus, placenta, and a liter of amniotic fluid, perfused by a large fraction of cardiac output.",
+    "id": 427
+  },
+  {
+    "chapter": 28,
+    "front": "What are the leading indications for a first cesarean delivery?",
+    "back": "Failure to progress, non-reassuring fetal status, malpresentation such as breech or transverse lie, prior uterine surgery, and placental abnormalities like placenta previa.",
+    "id": 428
+  },
+  {
+    "chapter": 28,
+    "front": "What is the leading cause of maternal death worldwide, and its most common postpartum source?",
+    "back": "Obstetric hemorrhage. The most common cause of postpartum hemorrhage is uterine atony, the failure of the uterus to contract and clamp its own vessels after delivery.",
+    "id": 429
+  },
+  {
+    "chapter": 28,
+    "front": "Describe the layered steps of a cesarean delivery.",
+    "back": "The abdomen is opened through a Pfannenstiel incision down through fascia and peritoneum, a bladder flap is created, a low transverse uterine incision delivers the fetus, and the layers are closed, with fascia providing lasting strength.",
+    "id": 430
+  },
+  {
+    "chapter": 28,
+    "front": "What are the classic prerequisites for operative vaginal delivery with forceps or vacuum?",
+    "back": "The cervix must be fully dilated, the head engaged, the position known, and the bladder empty. These conditions separate a safe assisted delivery from an injury.",
+    "id": 431
+  },
+  {
+    "chapter": 28,
+    "front": "What is the graded escalation for postpartum hemorrhage from atony?",
+    "back": "Bimanual massage and uterotonics (oxytocin, then methylergonovine, carboprost, or misoprostol), then balloon tamponade, B-Lynch compression sutures, uterine and internal iliac artery ligation, and finally hysterectomy as last resort.",
+    "id": 432
+  },
+  {
+    "chapter": 28,
+    "front": "What is the B-Lynch suture?",
+    "back": "A compression suture that wraps the uterus in a brace of absorbable suture and physically squeezes it, an elegant technique that can preserve the uterus when atony resists drugs.",
+    "id": 433
+  },
+  {
+    "chapter": 28,
+    "front": "What distinguishes salpingostomy from salpingectomy for tubal ectopic pregnancy?",
+    "back": "Salpingostomy incises the tube and removes the pregnancy while preserving the tube for fertility. Salpingectomy removes the tube, preferred when it is badly damaged, bleeding is uncontrolled, or childbearing is complete.",
+    "id": 434
+  },
+  {
+    "chapter": 28,
+    "front": "What is cervical cerclage, and what condition does it treat?",
+    "back": "A purse-string or mattress suture placed around the cervix to hold it closed, treating cervical insufficiency. It uses transvaginal McDonald or Shirodkar techniques, or a transabdominal approach.",
+    "id": 435
+  },
+  {
+    "chapter": 28,
+    "front": "How is the placenta accreta spectrum definitively managed?",
+    "back": "Often by planned cesarean hysterectomy: the fetus is delivered through an incision avoiding the placenta, the placenta is left in place, and the uterus is removed with it still attached by a multidisciplinary team.",
+    "id": 436
+  },
+  {
+    "chapter": 28,
+    "front": "Why is the bladder the danger structure most directly in the cesarean surgeon's path?",
+    "back": "It sits against the anterior lower uterine segment and is reflected downward during cesarean. After a prior cesarean, dense scar can fuse it to the lower segment, risking inadvertent cystotomy.",
+    "id": 437
+  },
+  {
+    "chapter": 28,
+    "front": "Why is a classical (upper-segment) uterine incision avoided when possible?",
+    "back": "It heals into a weaker scar carrying a meaningful risk of rupture in a subsequent labor, mandating delivery by repeat cesarean before labor begins.",
+    "id": 438
+  },
+  {
+    "chapter": 28,
+    "front": "What is endometritis, and how is it prevented and treated after cesarean?",
+    "back": "Infection of the uterine lining after delivery presenting with fever, uterine tenderness, and foul lochia. It is prevented partly by a prophylactic antibiotic dose before incision and treated with broad-spectrum antibiotics.",
+    "id": 439
+  },
+  {
+    "chapter": 28,
+    "front": "What modern advances address obstetric hemorrhage besides drugs and sutures?",
+    "back": "Uterine artery embolization by interventional radiology can occlude the arteries and spare hysterectomy, and prophylactic arterial balloon catheters placed before high-risk deliveries allow rapid vascular control if bleeding erupts.",
+    "id": 440
+  },
+  {
+    "chapter": 29,
+    "front": "How is plastic and reconstructive surgery defined as a specialty?",
+    "back": "It is defined by a method rather than a region or organ, a way of moving, borrowing, and replacing tissue to restore form and function anywhere it has been lost. It overlaps with nearly every surgical field and often closes defects other surgeons create.",
+    "id": 441
+  },
+  {
+    "chapter": 29,
+    "front": "What is the reconstructive ladder?",
+    "back": "The graded menu of wound closure options from simplest to most complex: secondary intention, primary closure, skin graft, local or regional flap, and free tissue transfer. The surgeon climbs only as high as the wound demands.",
+    "id": 442
+  },
+  {
+    "chapter": 29,
+    "front": "What is the reconstructive elevator?",
+    "back": "A modern revision of the ladder metaphor recognizing that the best option is not always the simplest. The surgeon may go directly to a complex flap when it gives a far superior result, skipping intermediate rungs.",
+    "id": 443
+  },
+  {
+    "chapter": 29,
+    "front": "Why can a skin graft not survive on bare bone, tendon, or hardware?",
+    "back": "A graft is detached from its blood supply and survives only by inosculation, the ingrowth of vessels from the recipient bed. Bare bone, tendon, and hardware cannot supply those vessels, so a graft laid on them will not take.",
+    "id": 444
+  },
+  {
+    "chapter": 29,
+    "front": "How do split thickness and full thickness skin grafts differ?",
+    "back": "A split thickness graft takes epidermis and part of the dermis, covers large areas, but contracts more. A full thickness graft takes the entire dermis, gives a better cosmetic result with less contraction, but needs a well vascularized bed and direct donor closure.",
+    "id": 445
+  },
+  {
+    "chapter": 29,
+    "front": "What distinguishes a flap from a graft?",
+    "back": "A flap carries its own blood supply, so it can cover surfaces a graft cannot survive on, including exposed bone, tendon, joint, and implants, and it can bring bulk, muscle, and bone to rebuild a three dimensional defect.",
+    "id": 446
+  },
+  {
+    "chapter": 29,
+    "front": "What is a Z-plasty used for?",
+    "back": "It transposes two triangular flaps to lengthen and reorient a scar or release a contracture, converting a straight tension line into a zigzag that gains length along the original axis.",
+    "id": 447
+  },
+  {
+    "chapter": 29,
+    "front": "What is free tissue transfer and its technical signature?",
+    "back": "Tissue is detached from its native blood supply, moved to a distant defect, and revived by sewing its artery and vein to recipient vessels under the microscope. This microvascular anastomosis joins vessels one to three millimeters wide and is the signature of modern microsurgery.",
+    "id": 448
+  },
+  {
+    "chapter": 29,
+    "front": "Name four workhorse free flaps and what each provides.",
+    "back": "The DIEP transfers lower abdominal skin and fat for the breast; the ALT gives a large pliable skin and fat sheet; the radial forearm gives thin supple tissue for mouth and face; the fibula supplies long vascularized bone for the mandible.",
+    "id": 449
+  },
+  {
+    "chapter": 29,
+    "front": "What is an angiosome?",
+    "back": "The three dimensional block of tissue, skin, fat, muscle, and bone, supplied by a single source artery and its accompanying vein. The body is a mosaic of these territories, and a flap is designed around one or a reliable portion of one.",
+    "id": 450
+  },
+  {
+    "chapter": 29,
+    "front": "What are perforators, and why do they matter for flap design?",
+    "back": "Perforators are small vessels that pierce up through or between muscles to reach the overlying skin and fat. A perforator flap is designed around them, letting the surgeon harvest skin and fat while sparing the underlying muscle.",
+    "id": 451
+  },
+  {
+    "chapter": 29,
+    "front": "How do venous and arterial thrombosis present in a free flap?",
+    "back": "Venous thrombosis makes the flap blue, swollen, congested, and briskly bleeding dark blood. Arterial thrombosis makes it pale, cool, and slow to refill. Venous compromise is more common, and either is a flap threatening emergency.",
+    "id": 452
+  },
+  {
+    "chapter": 29,
+    "front": "Why is an Allen test required before a radial forearm flap?",
+    "back": "The harvest sacrifices the radial artery, so the surgeon must confirm that the hand's blood supply through the ulnar artery is adequate before taking the vessel. Respecting the donor site is a mark of the mature reconstructive surgeon.",
+    "id": 453
+  },
+  {
+    "chapter": 29,
+    "front": "How is a threatened free flap monitored and rescued?",
+    "back": "It is watched intensively by clinical exam, handheld or implantable Doppler, and tissue oximetry. A failing flap prompts urgent return to the operating room for clot removal and anastomotic revision, with a rescue window often just hours.",
+    "id": 454
+  },
+  {
+    "chapter": 29,
+    "front": "What is vascularized composite allotransplantation?",
+    "back": "The transplantation of complex tissue units from a donor, most dramatically the hand and face, first achieved as a partial face transplant in France in 2005. It restores what no autologous reconstruction could but demands lifelong immunosuppression.",
+    "id": 455
+  },
+  {
+    "chapter": 30,
+    "front": "How is pediatric surgery defined as a specialty?",
+    "back": "It is defined by its patient, the child, from premature newborn to adolescent. It combines the general and thoracic surgical care of children with the correction of congenital anomalies, a dual identity that sets it apart from adult disciplines.",
+    "id": 456
+  },
+  {
+    "chapter": 30,
+    "front": "What is the founding principle that children are not small adults?",
+    "back": "Neonates lose heat across a large surface area with little fat, have tiny blood volumes, shift fluid rapidly across immature kidneys, clear drugs differently, and have naive immunity. This physiology, more than any operation, defines the discipline.",
+    "id": 457
+  },
+  {
+    "chapter": 30,
+    "front": "How does esophageal atresia with tracheoesophageal fistula present?",
+    "back": "A newborn cannot swallow saliva and coughs or turns blue with feeding. The esophagus ends in a blind pouch that often communicates with the trachea, and the diagnosis is confirmed when a feeding tube coils in the upper pouch.",
+    "id": 458
+  },
+  {
+    "chapter": 30,
+    "front": "What is the true lethal threat in congenital diaphragmatic hernia?",
+    "back": "Not the hernia itself but the pulmonary hypoplasia and pulmonary hypertension of the crowded lung. Survival is decided by lung development, so the neonate is stabilized first and the defect repaired only once the pulmonary circulation settles.",
+    "id": 459
+  },
+  {
+    "chapter": 30,
+    "front": "How do gastroschisis and omphalocele differ?",
+    "back": "Gastroschisis herniates bowel through a defect beside the cord with no covering sac. Omphalocele herniates bowel and sometimes liver through the cord within a membranous sac. Both are abdominal wall defects present at birth.",
+    "id": 460
+  },
+  {
+    "chapter": 30,
+    "front": "What is the classic presentation of hypertrophic pyloric stenosis?",
+    "back": "A firstborn male at three to six weeks with projectile nonbilious vomiting, a palpable olive in the epigastrium, and a hypochloremic hypokalemic metabolic alkalosis from loss of gastric acid.",
+    "id": 461
+  },
+  {
+    "chapter": 30,
+    "front": "What does the Ramstedt pyloromyotomy do?",
+    "back": "It divides the hypertrophied pyloric muscle down to but not through the mucosa, splitting the obstructing ring without opening the lumen. It is done only after the metabolic alkalosis and dehydration are corrected.",
+    "id": 462
+  },
+  {
+    "chapter": 30,
+    "front": "How does intussusception present and how is it usually treated?",
+    "back": "Between three months and three years with intermittent colicky pain, drawing up the legs, and late currant jelly stool. It is most often reduced by air or contrast enema; operation is reserved for failed reduction, peritonitis, or a lead point.",
+    "id": 463
+  },
+  {
+    "chapter": 30,
+    "front": "What is the operative principle for Hirschsprung disease?",
+    "back": "The pull-through: resection of the aganglionic distal segment and anastomosis of normally innervated proximal bowel down to the anus, now often done in a single stage by transanal or laparoscopically assisted approaches.",
+    "id": 464
+  },
+  {
+    "chapter": 30,
+    "front": "What operation corrects anorectal malformations, and who is it associated with?",
+    "back": "The posterior sagittal anorectoplasty, associated with Alberto Pena. It opens the perineum in the midline, separates the rectum from any urinary or genital fistula, and places the pulled-through rectum within the muscle complex for continence.",
+    "id": 465
+  },
+  {
+    "chapter": 30,
+    "front": "How is an inguinal hernia repaired in a child versus an adult?",
+    "back": "In a child it is a high ligation of the patent processus vaginalis, not the tension-free mesh reconstruction used in adults. The undescended testis is treated by orchidopexy, fixing it into the scrotum.",
+    "id": 466
+  },
+  {
+    "chapter": 30,
+    "front": "Which pediatric solid tumors are most prominent, and how are they managed?",
+    "back": "Wilms tumor of the kidney and neuroblastoma of the sympathetic chain and adrenal medulla, presenting as abdominal masses. They are treated within multidisciplinary protocols combining surgery with chemotherapy and sometimes radiation.",
+    "id": 467
+  },
+  {
+    "chapter": 30,
+    "front": "Which named structures are the danger points in esophageal atresia repair?",
+    "back": "The recurrent laryngeal nerves in the neck and mediastinum, the azygos vein arching across the field and often divided, and the membranous trachea against the fistula, whose closure must be secure without narrowing the airway.",
+    "id": 468
+  },
+  {
+    "chapter": 30,
+    "front": "What are the characteristic complications after esophageal atresia repair?",
+    "back": "Anastomotic leak, which may present as a pleural effusion or saliva in a chest drain, and late stricture at the anastomosis, which is common enough that dilation is often part of the expected course.",
+    "id": 469
+  },
+  {
+    "chapter": 30,
+    "front": "How has fetal surgery advanced the specialty?",
+    "back": "Prenatal repair of open spina bifida improves neurologic outcome and reduces shunting, and fetoscopic endoluminal tracheal occlusion places a tracheal balloon to grow the hypoplastic lung in severe diaphragmatic hernia. It is reserved for selected cases.",
+    "id": 470
+  },
+  {
+    "chapter": 31,
+    "front": "What defines minimally invasive surgery as a discipline?",
+    "back": "It is a method rather than an organ specialty. The surgeon reaches the target through small incisions or a natural orifice using a camera and long instruments, trading direct hand access for a large reduction in the trauma of getting there.",
+    "id": 471
+  },
+  {
+    "chapter": 31,
+    "front": "What are the main platform families of minimally invasive surgery?",
+    "back": "Laparoscopy in the insufflated abdomen, thoracoscopy in the chest, flexible therapeutic endoscopy through the natural lumens, and robotic surgery at a console. All share the surgeon working at a distance from the field through a technological intermediary.",
+    "id": 472
+  },
+  {
+    "chapter": 31,
+    "front": "Why is carbon dioxide used to create the pneumoperitoneum?",
+    "back": "Carbon dioxide does not support combustion and dissolves readily in blood, which limits the danger of gas embolism. It is insufflated to a controlled pressure to lift the abdominal wall away from the viscera.",
+    "id": 473
+  },
+  {
+    "chapter": 31,
+    "front": "What two ergonomic penalties shape everything the laparoscopic surgeon does?",
+    "back": "The loss of tactile feedback, so tissue is judged by eye rather than touch, and the fulcrum effect, where the instrument pivots at the fixed port so the tip moves opposite to the hand.",
+    "id": 474
+  },
+  {
+    "chapter": 31,
+    "front": "How does thoracoscopy create its working space compared with laparoscopy?",
+    "back": "In video-assisted thoracoscopic surgery the lung is collapsed to create the working space rather than a gas being insufflated, and the rigid ribcage provides fixed ports for resecting lung, pleura, and mediastinal structures.",
+    "id": 475
+  },
+  {
+    "chapter": 31,
+    "front": "What does ERCP accomplish through flexible endoscopy?",
+    "back": "Endoscopic retrograde cholangiopancreatography cannulates the biliary and pancreatic ducts through the ampulla to extract stones and relieve obstruction, all without any incision in the body wall.",
+    "id": 476
+  },
+  {
+    "chapter": 31,
+    "front": "What do endoscopic mucosal resection and endoscopic submucosal dissection do?",
+    "back": "They lift and excise early cancers of the gastrointestinal lining in one piece, removing a tumor through the mouth or the anus with no incision in the body wall.",
+    "id": 477
+  },
+  {
+    "chapter": 31,
+    "front": "What ergonomic advantages does the robotic console restore?",
+    "back": "A wristed tip that bends and rotates like a human wrist, three-dimensional magnified vision, tremor filtration, motion scaling, and reversal of the fulcrum effect so hand and instrument move together intuitively.",
+    "id": 478
+  },
+  {
+    "chapter": 31,
+    "front": "What is the main tradeoff of robotic surgery?",
+    "back": "High capital and per-case cost, added setup time, and near-total loss of haptic feedback, since the surgeon at the console feels almost nothing of the tissue and must rely entirely on vision.",
+    "id": 479
+  },
+  {
+    "chapter": 31,
+    "front": "What is the signature early complication of minimally invasive surgery, and why?",
+    "back": "Access injury, because the Veress needle or first trocar enters blind and can wound the small bowel or the aorta, inferior vena cava, and iliac vessels in the midline retroperitoneum before the operation has even begun.",
+    "id": 480
+  },
+  {
+    "chapter": 31,
+    "front": "How does the pneumoperitoneum affect cardiac and respiratory physiology?",
+    "back": "Raised intra-abdominal pressure compresses the vena cava and reduces venous return, lowering cardiac output, while pushing the diaphragm up and raising airway pressures. Absorbed carbon dioxide causes hypercarbia and respiratory acidosis.",
+    "id": 481
+  },
+  {
+    "chapter": 31,
+    "front": "Why is thermal injury a distinctive danger in minimally invasive surgery?",
+    "back": "The surgeon watches only a small magnified portion of the field, so an instrument tip, stray current, or hot metal outside the camera's view can burn bowel or vessel unseen, sometimes presenting days later as peritonitis.",
+    "id": 482
+  },
+  {
+    "chapter": 31,
+    "front": "How should the decision to convert to open surgery be understood?",
+    "back": "As sound judgment rather than failure. When anatomy cannot be seen safely or bleeding cannot be controlled through the ports, converting early, before a complication occurs, is a mark of good surgery.",
+    "id": 483
+  },
+  {
+    "chapter": 31,
+    "front": "What causes shoulder-tip pain after a laparoscopic operation?",
+    "back": "Residual carbon dioxide irritating the diaphragm. It is a common and self-limited feature of the fast recovery that follows an uncomplicated minimally invasive operation.",
+    "id": 484
+  },
+  {
+    "chapter": 31,
+    "front": "Which surgeon performed the laparoscopic cholecystectomy that caught fire, and when?",
+    "back": "Philippe Mouret in Lyon performed one in 1987, followed by Francois Dubois in Paris. Erich Muhe had removed a gallbladder laparoscopically in 1985 but went largely unrecognized. Within about five years the operation became the standard of care.",
+    "id": 485
+  },
+  {
+    "chapter": 32,
+    "front": "Which four sciences are converging on the operating room today?",
+    "back": "Computing, digital imaging, materials science, and the analysis of very large bodies of data. Their convergence, rather than any single invention, is what makes the current period feel different in kind.",
+    "id": 486
+  },
+  {
+    "chapter": 32,
+    "front": "What lesson did laparoscopic cholecystectomy teach about adopting innovation?",
+    "back": "It spread ahead of the evidence in the early 1990s and produced a wave of bile duct injuries before training and standards caught up, reinforcing that surgery should demand demonstrated benefit rather than adopt on enthusiasm.",
+    "id": 487
+  },
+  {
+    "chapter": 32,
+    "front": "What was the traditional Halstedian model of surgical training?",
+    "back": "See one, do one, teach one. A resident learned by watching an operation, performing it under supervision, then teaching it to a junior, climbing the learning curve on living patients over years.",
+    "id": 488
+  },
+  {
+    "chapter": 32,
+    "front": "How do virtual reality and haptic simulators build technical skill?",
+    "back": "They reproduce the laparoscopic or endoscopic view and let the trainee manipulate virtual instruments, while haptic systems add force feedback so simulated tissue pushes back. A trainee can rehearse a procedure dozens of times before touching a patient.",
+    "id": 489
+  },
+  {
+    "chapter": 32,
+    "front": "What is the shift from time based to proficiency based training?",
+    "back": "Instead of advancing after a set rotation or case count, a resident advances only after demonstrating a defined skill level on objective metrics such as path length, economy of motion, time, and error count.",
+    "id": 490
+  },
+  {
+    "chapter": 32,
+    "front": "What is surgical rehearsal on patient specific anatomy?",
+    "back": "Reconstructing the patient's own imaging into a three dimensional model the surgeon rehearses on before the operation, letting the team plan the approach and choose instruments and implants in advance for the hardest cases.",
+    "id": 491
+  },
+  {
+    "chapter": 32,
+    "front": "Where is machine learning most mature in surgical care?",
+    "back": "In medical imaging and pathology, where models detect and classify findings, flag nodules, measure aneurysms, grade tumors, and read digitized slides, acting as a tireless second set of eyes rather than replacing the radiologist or pathologist.",
+    "id": 492
+  },
+  {
+    "chapter": 32,
+    "front": "What is surgical data science?",
+    "back": "Computer vision applied to annotated operative video. Models trained on expert-marked phases, instruments, and anatomy can recognize the field in real time, warn when dissection nears a danger zone, and form a rich teaching archive.",
+    "id": 493
+  },
+  {
+    "chapter": 32,
+    "front": "What do predictive analytics offer in perioperative care?",
+    "back": "Models trained on records, vital signs, and lab trends estimate the probability of wound infection, cardiac events, or readmission, and can detect the early signature of deterioration hours before it becomes clinically obvious.",
+    "id": 494
+  },
+  {
+    "chapter": 32,
+    "front": "What are the honest limitations of machine learning in surgery?",
+    "back": "Bias inherited from training data, black box opacity, failure of performance to transfer between settings without external validation, and unresolved accountability. These systems must inform and never replace the surgeon's responsibility.",
+    "id": 495
+  },
+  {
+    "chapter": 32,
+    "front": "What is telesurgery and what has been its central obstacle?",
+    "back": "Operating on a patient at a distance through a networked console. The central obstacle is latency, the lag between the surgeon's hand and the instrument's response, since even a fraction of a second makes fine manipulation unsafe.",
+    "id": 496
+  },
+  {
+    "chapter": 32,
+    "front": "What is the central challenge of augmented reality overlays in soft tissue?",
+    "back": "Registration. An overlay is only as trustworthy as its alignment with the real anatomy, and living tissue moves, deforms, and bleeds in ways a static preoperative scan does not capture.",
+    "id": 497
+  },
+  {
+    "chapter": 32,
+    "front": "How is three dimensional printing used routinely in surgery today?",
+    "back": "Printed anatomic models plan complex reconstructions and counsel patients, patient specific cutting guides and drilling templates transfer a plan precisely, and custom titanium or polymer implants replace bone shaped exactly to the defect.",
+    "id": 498
+  },
+  {
+    "chapter": 32,
+    "front": "What is deskilling and why does it matter?",
+    "back": "When a machine performs part of a task, the human who relies on it may lose the ability to do that part unaided. A surgeon trained only on the robot may falter when it fails, so preserving underlying competence is a real obligation.",
+    "id": 499
+  },
+  {
+    "chapter": 32,
+    "front": "What was the Lindbergh Operation of 2001?",
+    "back": "Jacques Marescaux led a team in which a surgeon in New York removed the gallbladder of a patient in Strasbourg, France. A fiber optic link held round-trip latency near a hundred and fifty milliseconds, proving remote surgery across great distance was achievable.",
+    "id": 500
+  }
+]
